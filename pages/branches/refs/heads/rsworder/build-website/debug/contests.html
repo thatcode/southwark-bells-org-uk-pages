@@ -1,0 +1,439 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-9ndCyUaIbzAi2FUVXJi0CjmCapSmO7SnpJef0486qhLnuZ2cdeRhO02iuK6FUUVM" crossorigin="anonymous">
+		<link href="./css/style.css" rel="stylesheet">
+		<title>Southwark Cathedral Society of Bellringers: Competition Ringing</title>
+		<link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-touch-icon.png">
+		<link rel="icon" type="image/png" sizes="32x32" href="/favicon/favicon-32x32.png">
+		<link r="image/png" sizes="16x16" href="/favicon/favicon-16x16.png">
+		<link rel="manifest" href="/favicon/site.webmanifest">
+		<link rel="mask-icon" href="/favicon/safari-pinned-tab.svg" color="#5bbad5">
+		<link rel="shortcut icon" href="/favicon/favicon.ico">
+		<meta name="msapplication-TileColor" content="#da532c">
+		<meta name="msapplication-config" content="/favicon/browserconfig.xml">
+		<meta name="theme-color" content="#ffffff">
+	</head>
+	<body>
+		<div class="container">
+			<div class="row collapse show" id="hideSize">
+				<div class="col-3 col-md-2"><a class="btn btn-primary" data-bs-toggle="collapse" href="#hideSize" role="button" aria-expanded="false" aria-controls="hideSize">Hide debug</a></div>
+				<div class="col-3 col-md-2 col-lg-1 d-block d-sm-none"><h1>XS</h1></div>
+				<div class="col-3 col-md-2 col-lg-1 d-none d-sm-block d-md-none"><h1>SM</h1></div>
+				<div class="col-3 col-md-2 col-lg-1 d-none d-md-block d-lg-none"><h1>MD</h1></div>
+				<div class="col-3 col-md-2 col-lg-1 d-none d-lg-block d-xl-none"><h1>LG</h1></div>
+				<div class="col-3 col-md-2 col-lg-1 d-none d-xl-block d-xxl-none"><h1>XL</h1></div>
+				<div class="col-3 col-md-2 col-lg-1 d-none d-xxl-block"><h1>XXL</h1></div>
+				<div class="col-3 col-md-2 col-lg-1"><h1 id="debugWidth"></h1></div>
+				<div class="col-4 col-lg-6 d-none d-md-block">&nbsp;</div>
+				<div class="col-3 col-md-2"><a class="btn btn-primary" href="./debug_page_list.html" role="button">List of pages</a></div>
+			</div>
+		</div>
+		<div class="container">
+			<div class="row position-relative">
+				<div class="col-12 ratio ratio-21x9 mx-auto background-image" style="background-image:url(./background-images/contests.jpg);">
+					<!-- Images should be 1750px wide, 750px high -->
+				</div>
+				<div class="col-12 position-absolute">
+					<nav class="navbar navbar-expand-md rounded">
+						<div class="container-fluid">
+							<a class="navbar-brand" href="./index.html">
+								<img src="./images/logo.gif" alt="Logo of the society">
+							</a>
+							<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+								<span class="navbar-toggler-icon"></span>
+							</button>
+							<div class="collapse navbar-collapse" id="navbarSupportedContent">
+								<ul class="navbar-nav me-auto mb-2 mb-md-0">
+									<li class="nav-item"><a class="nav-link" href="./ringing.html">Ringing Times</a></li>
+									<li class="nav-item dropdown">
+										<a class="nav-link dropdown-toggle" id="navbarDropdownVisitors" role="button" data-bs-toggle="dropdown" aria-expanded="false">Visitors</a>
+										<ul class="dropdown-menu" aria-labelledby="navbarDropdownVisitors">
+											<li><a class="dropdown-item" href="./visitors.html#getting-here">Getting Here</a></li>
+											<li><hr class="dropdown-divider"></li>
+											<li><a class="dropdown-item" href="./visitors.html#visiting-ringers">Visiting Ringers</a></li>
+											<li><a class="dropdown-item" href="./visitors.html#visiting-bands">Visiting Bands</a></li>
+											<li><hr class="dropdown-divider"></li>
+											<li><a class="dropdown-item" href="./peals.html">Peals</a></li>
+										</ul>
+									</li>
+									<li class="nav-item dropdown">
+										<a class="nav-link dropdown-toggle" id="navbarDropdownSociety" role="button" data-bs-toggle="dropdown" aria-expanded="false">The Society</a>
+										<ul class="dropdown-menu" aria-labelledby="navbarDropdownSociety">
+											<li><a class="dropdown-item" href="./officers.html">Officers</a></li>
+											<li><a class="dropdown-item active" aria-current="page" href="./contests.html">Contests</a></li>
+											<li><hr class="dropdown-divider"></li>
+											<li><a class="dropdown-item" href="./peals.html#society">Peals by the Society</a></li>
+											<li><a class="dropdown-item" href="./history.html#society">History of the Society</a></li>
+											<li><hr class="dropdown-divider"></li>
+											<li><a class="dropdown-item" href="./history.html#bigring">The Big Ring</a></li>
+											<li><a class="dropdown-item" href="./history.html#dickens">Charles Dickens at Southwark</a></li>
+										</ul>
+									</li>
+									<li class="nav-item dropdown">
+										<a class="nav-link dropdown-toggle" id="navbarDropdownCathedral" role="button" data-bs-toggle="dropdown" aria-expanded="false">The Cathedral</a>
+										<ul class="dropdown-menu" aria-labelledby="navbarDropdownCathedral">
+											<li><a class="dropdown-item" aria-current="page" href="http://cathedral.southwark.anglican.org">The Cathedral Website</a></li>
+											<li><hr class="dropdown-divider"></li>
+											<li><a class="dropdown-item" href="./bells.html#bells">Bells</a></li>
+											<li><a class="dropdown-item" href="./bells.html#sharp2">The Sharp 2<sup>nd</sup></a></li>
+											<li><hr class="dropdown-divider"></li>
+											<li><a class="dropdown-item" href="./peals.html#cathedral">Peals at the Cathedral</a></li>
+											<li><a class="dropdown-item" href="./bells.html#history">History of the Bells</a></li>
+										</ul>
+									</li>
+									<li class="nav-item"><a class="nav-link" href="./links.html">Links</a></li>
+								</ul>
+							</div>
+						</div>
+					</nav>
+					<div class="background-front text-center">
+						<h1>Competition Ringing</h1>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="container pt-3 pages-contests">
+			<div class="row">
+				<h1 id="top">Competitions</h1>
+				<div class="row">
+					<div class="col-5 col-sm-4 col-md-3 col-lg-2">
+						<a href="#tewks">
+							<p>Tewkesbury Shield</p>
+						</a>
+					</div>
+				</div>
+				<h2 id="nat-12">The National 12 Bell Striking Contest</h2>
+				<div class="row">
+					<div class="col-12 col-xl-6">
+						<figure class="figure">
+							<img src="./images/12bell6.jpg" alt="The band at Amersham in 2005"/>
+							<figcaption class="figure-caption">The band at Amersham in 2005.</figcaption>
+						</figure>
+					</div>
+					<div class="col-12 col-xl-6">
+						<figure class="figure">
+							<img src="./images/12bell1.gif" alt="&quot;It's an Uphill Struggle&quot; - The squad at Solihull in 1997"/>
+							<figcaption class="figure-caption">&quot;It's an Uphill Struggle&quot; - The squad at Solihull in 1997.</figcaption>
+						</figure>
+					</div>
+				</div>
+				<p>Southwark has entered the National 12 Bell Striking Contest 23 times, reaching the final 2006 and hosting the final in 2017. Our results have been as follows:</p>
+				<div class="row">
+					<div class="col-12 d-block d-md-none"><p>More information is available on wider screens.</p></div>
+			
+					<div class="col-1 d-none d-xxl-block">&nbsp;</div>
+					<div class="col-2 col-md-1"><p>Year</p></div>
+					<div class="col-4 col-md-2 col-xxl-1"><p>Stage</p></div>
+					<div class="col-4 col-md-2"><p>Venue</p></div>
+					<div class="col-2 col-lg-1"><p>Position</p></div>
+					<div class="col-1 col-lg-2 col-xxl-1 d-none d-md-block"><p>Score</p></div>
+					<div class="col-4 d-none d-md-block"><p>Method</p></div>
+					<div class="col-1 d-none d-xxl-block">&nbsp;</div>
+			
+					<div class="col-1 d-none d-xxl-block">&nbsp;</div>
+					<div class="col-2 col-md-1"><p>2023</p></div>
+					<div class="col-4 col-md-2 col-xxl-1"><p>Eliminator</p></div>
+					<div class="col-4 col-md-2"><p>Cheltenham</p></div>
+					<div class="col-2 col-lg-1"><p>4<sup>th</sup>=</p></div>
+					<div class="col-1 col-lg-2 col-xxl-1 d-none d-md-block"><p>76%</p></div>
+					<div class="col-4 d-none d-md-block"><p>Cambridge Surprise Maximus</p></div>
+					<div class="col-1 d-none d-xxl-block">&nbsp;</div>
+			
+					<div class="col-1 d-none d-xxl-block">&nbsp;</div>
+					<div class="col-2 col-md-1"><p>2022</p></div>
+					<div class="col-4 col-md-2 col-xxl-1"><p>Eliminator</p></div>
+					<div class="col-4 col-md-2"><p>St Magnus the Martyr, London</p></div>
+					<div class="col-2 col-lg-1"><p>6<sup>th</sup></p></div>
+					<div class="col-1 col-lg-2 col-xxl-1 d-none d-md-block"><p>58%</p></div>
+					<div class="col-4 d-none d-md-block"><p>Stedman Cinques</p></div>
+					<div class="col-1 d-none d-xxl-block">&nbsp;</div>
+			
+					<div class="col-1 d-none d-xxl-block">&nbsp;</div>
+					<div class="col-2 col-md-1"><p>2019</p></div>
+					<div class="col-4 col-md-2 col-xxl-1"><p>Eliminator</p></div>
+					<div class="col-4 col-md-2"><p>Leeds</p></div>
+					<div class="col-2 col-lg-1"><p>5<sup>th</sup></p></div>
+					<div class="col-1 col-lg-2 col-xxl-1 d-none d-md-block"><p>60%</p></div>
+					<div class="col-4 d-none d-md-block"><p>Stedman Cinques</p></div>
+					<div class="col-1 d-none d-xxl-block">&nbsp;</div>
+			
+					<div class="col-1 d-none d-xxl-block">&nbsp;</div>
+					<div class="col-2 col-md-1"><p>2018</p></div>
+					<div class="col-4 col-md-2 col-xxl-1"><p>Eliminator</p></div>
+					<div class="col-4 col-md-2"><p>Selby</p></div>
+					<div class="col-2 col-lg-1"><p>4<sup>th</sup></p></div>
+					<div class="col-1 col-lg-2 col-xxl-1 d-none d-md-block"><p>70%</p></div>
+					<div class="col-4 d-none d-md-block"><p>Cambridge Surprise Maximus</p></div>
+					<div class="col-1 d-none d-xxl-block">&nbsp;</div>
+			
+					<div class="col-1 d-none d-xxl-block">&nbsp;</div>
+					<div class="col-2 col-md-1"><p>2017</p></div>
+					<div class="col-4 col-md-2 col-xxl-1"><p>Final</p></div>
+					<div class="col-4 col-md-2"><p>Southwark</p></div>
+					<div class="col-2 col-lg-1"><p>8<sup>th</sup></p></div>
+					<div class="col-1 col-lg-2 col-xxl-1 d-none d-md-block"><p>56%</p></div>
+					<div class="col-4 d-none d-md-block"><p>Cambridge Surprise Maximus</p></div>
+					<div class="col-1 d-none d-xxl-block">&nbsp;</div>
+			
+					<div class="col-1 d-none d-xxl-block">&nbsp;</div>
+					<div class="col-2 col-md-1"><p>2016</p></div>
+					<div class="col-4 col-md-2 col-xxl-1"><p>Eliminator</p></div>
+					<div class="col-4 col-md-2"><p>Amersham</p></div>
+					<div class="col-2 col-lg-1"><p>6<sup>th</sup></p></div>
+					<div class="col-1 col-lg-2 col-xxl-1 d-none d-md-block"><p>67%</p></div>
+					<div class="col-4 d-none d-md-block"><p>Cambridge Surprise Maximus</p></div>
+					<div class="col-1 d-none d-xxl-block">&nbsp;</div>
+			
+					<div class="col-1 d-none d-xxl-block">&nbsp;</div>
+					<div class="col-2 col-md-1"><p>2015</p></div>
+					<div class="col-4 col-md-2 col-xxl-1"><p>Eliminator</p></div>
+					<div class="col-4 col-md-2"><p>St Nicholas, Liverpool</p></div>
+					<div class="col-2 col-lg-1"><p>4<sup>th</sup></p></div>
+					<div class="col-1 col-lg-2 col-xxl-1 d-none d-md-block"><p>69%</p></div>
+					<div class="col-4 d-none d-md-block"><p>Cambridge Surprise Maximus</p></div>
+					<div class="col-1 d-none d-xxl-block">&nbsp;</div>
+			
+					<div class="col-1 d-none d-xxl-block">&nbsp;</div>
+					<div class="col-2 col-md-1"><p>2014</p></div>
+					<div class="col-4 col-md-2 col-xxl-1"><p>Eliminator</p></div>
+					<div class="col-4 col-md-2"><p>Cripplegate</p></div>
+					<div class="col-2 col-lg-1"><p>5<sup>th</sup></p></div>
+					<div class="col-1 col-lg-2 col-xxl-1 d-none d-md-block"><p>64%</p></div>
+					<div class="col-4 d-none d-md-block"><p>Stedman Cinques</p></div>
+					<div class="col-1 d-none d-xxl-block">&nbsp;</div>
+			
+					<div class="col-1 d-none d-xxl-block">&nbsp;</div>
+					<div class="col-2 col-md-1"><p>2013</p></div>
+					<div class="col-4 col-md-2 col-xxl-1"><p>Eliminator</p></div>
+					<div class="col-4 col-md-2"><p>Kettering</p></div>
+					<div class="col-2 col-lg-1"><p>5<sup>th</sup></p></div>
+					<div class="col-1 col-lg-2 col-xxl-1 d-none d-md-block"><p>64%</p></div>
+					<div class="col-4 d-none d-md-block"><p>Cambridge Surprise Maximus</p></div>
+					<div class="col-1 d-none d-xxl-block">&nbsp;</div>
+			
+					<div class="col-1 d-none d-xxl-block">&nbsp;</div>
+					<div class="col-2 col-md-1"><p>2012</p></div>
+					<div class="col-4 col-md-2 col-xxl-1"><p>Eliminator</p></div>
+					<div class="col-4 col-md-2"><p>Aston</p></div>
+					<div class="col-2 col-lg-1"><p>5<sup>th</sup></p></div>
+					<div class="col-1 col-lg-2 col-xxl-1 d-none d-md-block"><p>59%</p></div>
+					<div class="col-4 d-none d-md-block"><p>Stedman Cinques</p></div>
+					<div class="col-1 d-none d-xxl-block">&nbsp;</div>
+			
+					<div class="col-1 d-none d-xxl-block">&nbsp;</div>
+					<div class="col-2 col-md-1"><p>2011</p></div>
+					<div class="col-4 col-md-2 col-xxl-1"><p>Eliminator</p></div>
+					<div class="col-4 col-md-2"><p>Birmingham</p></div>
+					<div class="col-2 col-lg-1"><p>5<sup>th</sup></p></div>
+					<div class="col-1 col-lg-2 col-xxl-1 d-none d-md-block"><p>68%</p></div>
+					<div class="col-4 d-none d-md-block"><p>Cambridge Surprise Maximus</p></div>
+					<div class="col-1 d-none d-xxl-block">&nbsp;</div>
+			
+					<div class="col-1 d-none d-xxl-block">&nbsp;</div>
+					<div class="col-2 col-md-1"><p>2010</p></div>
+					<div class="col-4 col-md-2 col-xxl-1"><p>Eliminator</p></div>
+					<div class="col-4 col-md-2"><p>Shoreditch</p></div>
+					<div class="col-2 col-lg-1">5<sup>th</sup></div>
+					<div class="col-1 col-lg-2 col-xxl-1 d-none d-md-block"><p>67%</p></div>
+					<div class="col-4 d-none d-md-block"><p>Cambridge Surprise Maximus</p></div>
+					<div class="col-1 d-none d-xxl-block">&nbsp;</div>
+			
+					<div class="col-1 d-none d-xxl-block">&nbsp;</div>
+					<div class="col-2 col-md-1"><p>2009</p></div>
+					<div class="col-4 col-md-2 col-xxl-1"><p>Eliminator</p></div>
+					<div class="col-4 col-md-2"><p>Sheffieldh</p></div>
+					<div class="col-2 col-lg-1">4<sup>th</sup></div>
+					<div class="col-1 col-lg-2 col-xxl-1 d-none d-md-block"><p>71%</p></div>
+					<div class="col-4 d-none d-md-block"><p>Stedman Cinques</p></div>
+					<div class="col-1 d-none d-xxl-block">&nbsp;</div>
+			
+					<div class="col-1 d-none d-xxl-block">&nbsp;</div>
+					<div class="col-2 col-md-1"><p>2008</p></div>
+					<div class="col-4 col-md-2 col-xxl-1"><p>Eliminator</p></div>
+					<div class="col-4 col-md-2"><p>Cheltenham</p></div>
+					<div class="col-2 col-lg-1"><p>4<sup>th</sup></p></div>
+					<div class="col-1 col-lg-2 col-xxl-1 d-none d-md-block"><p>71%</p></div>
+					<div class="col-4 d-none d-md-block"><p>Lincolnshire Maximus</p></div>
+					<div class="col-1 d-none d-xxl-block">&nbsp;</div>
+			
+					<div class="col-1 d-none d-xxl-block">&nbsp;</div>
+					<div class="col-2 col-md-1"><p>2007</p></div>
+					<div class="col-4 col-md-2 col-xxl-1"><p>Eliminator</p></div>
+					<div class="col-4 col-md-2"><p>Saffron Walden</p></div>
+					<div class="col-2 col-lg-1"><p>5<sup>th</sup></p></div>
+					<div class="col-1 col-lg-2 col-xxl-1 d-none d-md-block"><p>73%</p></div>
+					<div class="col-4 d-none d-md-block"><p>Cambridge Surprise Maximus</p></div>
+					<div class="col-1 d-none d-xxl-block">&nbsp;</div>
+			
+					<div class="col-1 d-none d-xxl-block">&nbsp;</div>
+					<div class="col-2 col-md-1"><p>2006</p></div>
+					<div class="col-4 col-md-2 col-xxl-1"><p>Final</p></div>
+					<div class="col-4 col-md-2"><p>Worcester</p></div>
+					<div class="col-2 col-lg-1"><p>7<sup>th</sup></p></div>
+					<div class="col-1 col-lg-2 col-xxl-1 d-none d-md-block"><p>64%</p></div>
+					<div class="col-4 d-none d-md-block"><p>Stedman Cinques</p></div>
+					<div class="col-1 d-none d-xxl-block">&nbsp;</div>
+			
+					<div class="col-1 d-none d-xxl-block">&nbsp;</div>
+					<div class="col-2 col-md-1"><p>2006</p></div>
+					<div class="col-4 col-md-2 col-xxl-1"><p>Eliminator</p></div>
+					<div class="col-4 col-md-2"><p>Southwark</p></div>
+					<div class="col-2 col-lg-1"><p>3<sup>rd</sup></p></div>
+					<div class="col-1 col-lg-2 col-xxl-1 d-none d-md-block"><p>88%</p></div>
+					<div class="col-4 d-none d-md-block"><p>Stedman Cinques</p></div>
+					<div class="col-1 d-none d-xxl-block">&nbsp;</div>
+			
+					<div class="col-1 d-none d-xxl-block">&nbsp;</div>
+					<div class="col-2 col-md-1"><p>2005</p></div>
+					<div class="col-4 col-md-2 col-xxl-1"><p>Eliminator</p></div>
+					<div class="col-4 col-md-2"><p>Amersham</p></div>
+					<div class="col-2 col-lg-1"><p>7<sup>th</sup></p></div>
+					<div class="col-1 col-lg-2 col-xxl-1 d-none d-md-block"><p>65%</p></div>
+					<div class="col-4 d-none d-md-block"><p>Cambridge Surprise Maximus</p></div>
+					<div class="col-1 d-none d-xxl-block">&nbsp;</div>
+			
+					<div class="col-1 d-none d-xxl-block">&nbsp;</div>
+					<div class="col-2 col-md-1"><p>2004</p></div>
+					<div class="col-4 col-md-2 col-xxl-1"><p>Eliminator</p></div>
+					<div class="col-4 col-md-2"><p>Evesham</p></div>
+					<div class="col-2 col-lg-1"><p>7<sup>th</sup></p></div>
+					<div class="col-1 col-lg-2 col-xxl-1 d-none d-md-block"><p>54%</p></div>
+					<div class="col-4 d-none d-md-block"><p>Cambridge Surprise Maximus</p></div>
+					<div class="col-1 d-none d-xxl-block">&nbsp;</div>
+			
+					<div class="col-1 d-none d-xxl-block">&nbsp;</div>
+					<div class="col-2 col-md-1"><p>2001</p></div>
+					<div class="col-4 col-md-2 col-xxl-1"><p>Eliminator</p></div>
+					<div class="col-4 col-md-2"><p>Reading</p></div>
+					<div class="col-2 col-lg-1"><p>6<sup>th</sup></p></div>
+					<div class="col-1 col-lg-2 col-xxl-1 d-none d-md-block"><p>193 faults</p></div>
+					<div class="col-4 d-none d-md-block"><p>Stedman Cinques</p></div>
+					<div class="col-1 d-none d-xxl-block">&nbsp;</div>
+			
+					<div class="col-1 d-none d-xxl-block">&nbsp;</div>
+					<div class="col-2 col-md-1"><p>2000</p></div>
+					<div class="col-4 col-md-2 col-xxl-1"><p>Eliminator</p></div>
+					<div class="col-4 col-md-2"><p>Towcester</p></div>
+					<div class="col-2 col-lg-1"><p>6<sup>th</sup></p></div>
+					<div class="col-1 col-lg-2 col-xxl-1 d-none d-md-block"><p>67%</p></div>
+					<div class="col-4 d-none d-md-block"><p>Cambridge Surprise Maximus</p></div>
+					<div class="col-1 d-none d-xxl-block">&nbsp;</div>
+			
+					<div class="col-1 d-none d-xxl-block">&nbsp;</div>
+					<div class="col-2 col-md-1"><p>1999</p></div>
+					<div class="col-4 col-md-2 col-xxl-1"><p>Eliminator</p></div>
+					<div class="col-4 col-md-2"><p>Southwark</p></div>
+					<div class="col-2 col-lg-1"><p>4<sup>th</sup></p></div>
+					<div class="col-1 col-lg-2 col-xxl-1 d-none d-md-block"><p>71%</p></div>
+					<div class="col-4 d-none d-md-block"><p>Erin Cinques</p></div>
+					<div class="col-1 d-none d-xxl-block">&nbsp;</div>
+			
+					<div class="col-1 d-none d-xxl-block">&nbsp;</div>
+					<div class="col-2 col-md-1"><p>1998</p></div>
+					<div class="col-4 col-md-2 col-xxl-1"><p>Eliminator</p></div>
+					<div class="col-4 col-md-2"><p>Leicester, St Margaret</p></div>
+					<div class="col-2 col-lg-1"><p>5<sup>th</sup></p></div>
+					<div class="col-1 col-lg-2 col-xxl-1 d-none d-md-block"><p>212 faults</p></div>
+					<div class="col-4 d-none d-md-block"><p>Cambridge Surprise Maximus</p></div>
+					<div class="col-1 d-none d-xxl-block">&nbsp;</div>
+			
+					<div class="col-1 d-none d-xxl-block">&nbsp;</div>
+					<div class="col-2 col-md-1"><p>1997</p></div>
+					<div class="col-4 col-md-2 col-xxl-1"><p>Eliminator</p></div>
+					<div class="col-4 col-md-2"><p>Solihull</p></div>
+					<div class="col-2 col-lg-1"><p>7<sup>th</sup></p></div>
+					<div class="col-1 col-lg-2 col-xxl-1 d-none d-md-block"><p>33%</p></div>
+					<div class="col-4 d-none d-md-block"><p>Stedman Cinques</p></div>
+					<div class="col-1 d-none d-xxl-block">&nbsp;</div>
+			
+					<div class="col-1 d-none d-xxl-block">&nbsp;</div>
+					<div class="col-2 col-md-1"><p>1996</p></div>
+					<div class="col-4 col-md-2 col-xxl-1"><p>Eliminator</p></div>
+					<div class="col-4 col-md-2"><p>Leicester Cathedral </p></div>
+					<div class="col-2 col-lg-1"><p>3<sup>rd</sup></p></div>
+					<div class="col-1 col-lg-2 col-xxl-1 d-none d-md-block"><p>184 faults</p></div>
+					<div class="col-4 d-none d-md-block"><p>Yorkshire Maximus</p></div>
+					<div class="col-1 d-none d-xxl-block">&nbsp;</div>
+				</div>
+				<div class="row">
+					<div class="col-4 col-md-3 col-lg-2">
+						<a href="#nat-12">
+							<p>National 12 Bell</p>
+						</a>
+					</div>
+				</div>
+				<h2 id="tewks">The Tewksbury Shield</h2>
+				<div class="row">
+					<div class="col-12 col-lg-6 col-xxl-4">
+						<figure class="figure">
+							<img src="./images/tewks6.jpg" alt="Tewksbury Abbey"/>
+							<figcaption class="figure-caption">Tewksbury Abbey.</figcaption>
+						</figure>
+					</div>
+					<div class="col-12 col-lg-6 col-xxl-4">
+						<figure class="figure">
+							<img src="./images/tewks3.jpg" alt="The band in 2002"/>
+							<figcaption class="figure-caption">The band in 2002.</figcaption>
+						</figure>
+					</div>
+					<div class="col-12 col-lg-6 col-xxl-4">
+						<figure class="figure">
+							<img src="./images/tewks2.jpg" alt="The winning band in 1999, Michael Uphill holding the trophy"/>
+							<figcaption class="figure-caption">The winning band in 1999, Michael Uphill holding the trophy.</figcaption>
+						</figure>
+					</div>
+				</div>
+				<p>The Society has entered the Tewksbury Shield competition three times and won twice.</p>
+				<div class="row">
+					<div class="col-1 col-lg-2 col-xl-3 d-none d-md-block">&nbsp;</div>
+					<div class="col-2 col-md-1"><p>Year</p></div>
+					<div class="col-3 col-md-2 col-xl-1"><p>Position</p></div>
+					<div class="col-2 col-xl-1"><p>Score</p></div>
+					<div class="col-5 col-lg-3 col-xl-2"><p>Method</p></div>
+					<div class="col-1 col-lg-2 col-xl-3 d-none d-md-block">&nbsp;</div>
+			
+					<div class="col-1 col-lg-2 col-xl-3 d-none d-md-block">&nbsp;</div>
+					<div class="col-2 col-md-1"><p>2002</p></div>
+					<div class="col-3 col-md-2 col-xl-1"><p>joint 5<sup>th</sup></p></div>
+					<div class="col-2 col-xl-1"><p></p></div>
+					<div class="col-5 col-lg-3 col-xl-2"><p>London (no. 3) S Royal</p></div>
+					<div class="col-1 col-lg-2 col-xl-3 d-none d-md-block">&nbsp;</div>
+			
+					<div class="col-1 col-lg-2 col-xl-3 d-none d-md-block">&nbsp;</div>
+					<div class="col-2 col-md-1"><p>2001</p></div>
+					<div class="col-3 col-md-2 col-xl-1"><p>1<sup>st</sup></p></div>
+					<div class="col-2 col-xl-1"><p>38 faults</p></div>
+					<div class="col-5 col-lg-3 col-xl-2"><p>Grandsire Caters</p></div>
+					<div class="col-1 col-lg-2 col-xl-3 d-none d-md-block">&nbsp;</div>
+			
+					<div class="col-1 col-lg-2 col-xl-3 d-none d-md-block">&nbsp;</div>
+					<div class="col-2 col-md-1"><p>1999</p></div>
+					<div class="col-3 col-md-2 col-xl-1"><p>1<sup>st</sup></p></div>
+					<div class="col-2 col-xl-1"><p>83%</p></div>
+					<div class="col-5 col-lg-3 col-xl-2"><p>Grandsire Caters</p></div>
+					<div class="col-1 col-lg-2 col-xl-3 d-none d-md-block">&nbsp;</div>
+				</div>
+				<div class="row">
+					<div class="col-4 col-md-3 col-lg-2">
+						<a href="#nat-12">
+							<p>National 12 Bell</p>
+						</a>
+					</div>
+					<div class="col-5 col-sm-4 col-md-3 col-lg-2">
+						<a href="#tewks">
+							<p>Tewkesbury Shield</p>
+						</a>
+					</div>
+				</div>
+			</div>
+		</div>
+		<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js" integrity="sha384-geWF76RCwLtnZ8qwWowPQNguL3RmwHVBC9FhGdlKrxdiJJigb/j/68SIy3Te4Bkz" crossorigin="anonymous"></script>
+		<script src="https://code.jquery.com/jquery-3.7.0.min.js" integrity="sha256-2Pmvv0kuTBOenSvLm6bvfBSSHrUJ+3A7x6P5Ebd07/g=" crossorigin="anonymous"></script>
+		<script src="./debug_js/debug_javascript.js"></script>
+
+		<div class="d-none" gen="1796655446.8984387"></div>
+	</body>
+</html>

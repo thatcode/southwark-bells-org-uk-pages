@@ -1,0 +1,637 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-9ndCyUaIbzAi2FUVXJi0CjmCapSmO7SnpJef0486qhLnuZ2cdeRhO02iuK6FUUVM" crossorigin="anonymous">
+		<link href="./css/style.css" rel="stylesheet">
+		<title>Southwark Cathedral Society of Bellringers: The Bells</title>
+		<link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-touch-icon.png">
+		<link rel="icon" type="image/png" sizes="32x32" href="/favicon/favicon-32x32.png">
+		<link r="image/png" sizes="16x16" href="/favicon/favicon-16x16.png">
+		<link rel="manifest" href="/favicon/site.webmanifest">
+		<link rel="mask-icon" href="/favicon/safari-pinned-tab.svg" color="#5bbad5">
+		<link rel="shortcut icon" href="/favicon/favicon.ico">
+		<meta name="msapplication-TileColor" content="#da532c">
+		<meta name="msapplication-config" content="/favicon/browserconfig.xml">
+		<meta name="theme-color" content="#ffffff">
+	</head>
+	<body>
+		<div class="container">
+			<div class="row collapse show" id="hideSize">
+				<div class="col-3 col-md-2"><a class="btn btn-primary" data-bs-toggle="collapse" href="#hideSize" role="button" aria-expanded="false" aria-controls="hideSize">Hide debug</a></div>
+				<div class="col-3 col-md-2 col-lg-1 d-block d-sm-none"><h1>XS</h1></div>
+				<div class="col-3 col-md-2 col-lg-1 d-none d-sm-block d-md-none"><h1>SM</h1></div>
+				<div class="col-3 col-md-2 col-lg-1 d-none d-md-block d-lg-none"><h1>MD</h1></div>
+				<div class="col-3 col-md-2 col-lg-1 d-none d-lg-block d-xl-none"><h1>LG</h1></div>
+				<div class="col-3 col-md-2 col-lg-1 d-none d-xl-block d-xxl-none"><h1>XL</h1></div>
+				<div class="col-3 col-md-2 col-lg-1 d-none d-xxl-block"><h1>XXL</h1></div>
+				<div class="col-3 col-md-2 col-lg-1"><h1 id="debugWidth"></h1></div>
+				<div class="col-4 col-lg-6 d-none d-md-block">&nbsp;</div>
+				<div class="col-3 col-md-2"><a class="btn btn-primary" href="./debug_page_list.html" role="button">List of pages</a></div>
+			</div>
+		</div>
+		<div class="container">
+			<div class="row position-relative">
+				<div class="col-12 ratio ratio-21x9 mx-auto background-image" style="background-image:url(./background-images/bells.jpg);">
+					<!-- Images should be 1750px wide, 750px high -->
+				</div>
+				<div class="col-12 position-absolute">
+					<nav class="navbar navbar-expand-md rounded">
+						<div class="container-fluid">
+							<a class="navbar-brand" href="./index.html">
+								<img src="./images/logo.gif" alt="Logo of the society">
+							</a>
+							<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+								<span class="navbar-toggler-icon"></span>
+							</button>
+							<div class="collapse navbar-collapse" id="navbarSupportedContent">
+								<ul class="navbar-nav me-auto mb-2 mb-md-0">
+									<li class="nav-item"><a class="nav-link" href="./ringing.html">Ringing Times</a></li>
+									<li class="nav-item dropdown">
+										<a class="nav-link dropdown-toggle" id="navbarDropdownVisitors" role="button" data-bs-toggle="dropdown" aria-expanded="false">Visitors</a>
+										<ul class="dropdown-menu" aria-labelledby="navbarDropdownVisitors">
+											<li><a class="dropdown-item" href="./visitors.html#getting-here">Getting Here</a></li>
+											<li><hr class="dropdown-divider"></li>
+											<li><a class="dropdown-item" href="./visitors.html#visiting-ringers">Visiting Ringers</a></li>
+											<li><a class="dropdown-item" href="./visitors.html#visiting-bands">Visiting Bands</a></li>
+											<li><hr class="dropdown-divider"></li>
+											<li><a class="dropdown-item" href="./peals.html">Peals</a></li>
+										</ul>
+									</li>
+									<li class="nav-item dropdown">
+										<a class="nav-link dropdown-toggle" id="navbarDropdownSociety" role="button" data-bs-toggle="dropdown" aria-expanded="false">The Society</a>
+										<ul class="dropdown-menu" aria-labelledby="navbarDropdownSociety">
+											<li><a class="dropdown-item" href="./officers.html">Officers</a></li>
+											<li><a class="dropdown-item" href="./contests.html">Contests</a></li>
+											<li><hr class="dropdown-divider"></li>
+											<li><a class="dropdown-item" href="./peals.html#society">Peals by the Society</a></li>
+											<li><a class="dropdown-item" href="./history.html#society">History of the Society</a></li>
+											<li><hr class="dropdown-divider"></li>
+											<li><a class="dropdown-item" href="./history.html#bigring">The Big Ring</a></li>
+											<li><a class="dropdown-item" href="./history.html#dickens">Charles Dickens at Southwark</a></li>
+										</ul>
+									</li>
+									<li class="nav-item dropdown">
+										<a class="nav-link dropdown-toggle" id="navbarDropdownCathedral" role="button" data-bs-toggle="dropdown" aria-expanded="false">The Cathedral</a>
+										<ul class="dropdown-menu" aria-labelledby="navbarDropdownCathedral">
+											<li><a class="dropdown-item" aria-current="page" href="http://cathedral.southwark.anglican.org">The Cathedral Website</a></li>
+											<li><hr class="dropdown-divider"></li>
+											<li><a class="dropdown-item active" aria-current="page" href="./bells.html#bells">Bells</a></li>
+											<li><a class="dropdown-item" href="./bells.html#sharp2">The Sharp 2<sup>nd</sup></a></li>
+											<li><hr class="dropdown-divider"></li>
+											<li><a class="dropdown-item" href="./peals.html#cathedral">Peals at the Cathedral</a></li>
+											<li><a class="dropdown-item" href="./bells.html#history">History of the Bells</a></li>
+										</ul>
+									</li>
+									<li class="nav-item"><a class="nav-link" href="./links.html">Links</a></li>
+								</ul>
+							</div>
+						</div>
+					</nav>
+					<div class="background-front text-center">
+						<h1>The Bells</h1>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="container pt-3 pages-bells">
+			<div class="row">
+				<h1 id="top">The Bells of Southwark Cathedral</h1>
+				<div class="row">
+					<div class="col-4 col-sm-3 col-md-2">
+						<a href="#sharp2">
+							<p>The sharp 2<sup>nd</sup></p>
+						</a>
+					</div>
+					<div class="col-5 col-sm-4 col-md-3 col-xl-2">
+						<a href="#history">
+							<p>A History of the Bells</p>
+						</a>
+					</div>
+				</div>
+				<h2 id="bells">The Present Ring</h2>
+				<p>Listen to a recording of the bells. <a href="./files/Bells.wav">Click to play</a>.</p>
+			
+				<div class="row">
+					<div class="col-12 d-block d-lg-none"><p>More information is available on wider screens.</p></div>
+			
+					<div class="col-3 col-sm-1"><p>Bell</p></div>
+					<div class="col-3 col-sm-2 col-lg-1"><p>Weight</p></div>
+					<div class="col-3 col-sm-2 col-lg-1"><p>Diameter</p></div>
+					<div class="col-3 col-sm-2 col-lg-1"><p>Note</p></div>
+					<div class="col-2 col-lg-1 d-none d-sm-block"><p>Cast</p></div>
+					<div class="col-3 col-lg-2 d-none d-sm-block"><p>Founder</p></div>
+					<div class="col-5 d-none d-lg-block text-center"><p>Inscription</p></div>
+			
+					<div class="col-3 col-sm-1"><p>1</p></div>
+					<div class="col-3 col-sm-2 col-lg-1"><p>6 2 26</p></div>
+					<div class="col-3 col-sm-2 col-lg-1"><p>30&frac14;&quot;</p></div>
+					<div class="col-3 col-sm-2 col-lg-1"><p>F</p></div>
+					<div class="col-2 col-lg-1 d-none d-sm-block"><p>1735</p></div>
+					<div class="col-3 col-lg-2 d-none d-sm-block"><p>Samuel Knight</p></div>
+					<div class="col-5 d-none d-lg-block text-center"><p>S K 1735</p></div>
+			
+					<div class="col-3 col-sm-1"><p>2&#9839;</p></div>
+					<div class="col-3 col-sm-2 col-lg-1"><p>7 1 7</div>
+					<div class="col-3 col-sm-2 col-lg-1"><p>30&frac34;&quot;</p></div>
+					<div class="col-3 col-sm-2 col-lg-1"><p>E</p></div>
+					<div class="col-2 col-lg-1 d-none d-sm-block"><p>2005</p></div>
+					<div class="col-3 col-lg-2 d-none d-sm-block"><p>Hayward Mills Associates</p></div>
+					<div class="col-5 d-none d-lg-block text-center">
+						<p>1905 - 2005<br/>
+						To celebrate the Centenary of<br/>
+						the Diocese of Southwark<br/>
+						and inauguration of St Saviour's as the<br/>
+						Cathedral Church<br/>
+						and to remember James G A Prior<br/>
+						1913 - 1994, Bellringer<br/>
+						Past Master &amp; Secretary of<br/>
+						The Ancient Society of College Youths<br/>
+						The Very Revd Colin Slee - Dean<br/>
+						Susan Adams &amp; Peter Floyd - Wardens</p>
+					</div>
+			
+					<div class="col-3 col-sm-1"><p>2</p></div>
+					<div class="col-3 col-sm-2 col-lg-1"><p>6 3 22</p></div>
+					<div class="col-3 col-sm-2 col-lg-1"><p>31&frac12;&quot;</p></div>
+					<div class="col-3 col-sm-2 col-lg-1"><p>E&#9837;</p></div>
+					<div class="col-2 col-lg-1 d-none d-sm-block"><p>1735</p></div>
+					<div class="col-3 col-lg-2 d-none d-sm-block"><p>Samuel Knight</p></div>
+					<div class="col-5 d-none d-lg-block text-center"><p>S K 1735</p></div>
+			
+					<div class="col-3 col-sm-1"><p>3</p></div>
+					<div class="col-3 col-sm-2 col-lg-1"><p>6 3 23</p></div>
+					<div class="col-3 col-sm-2 col-lg-1"><p>32&quot;</p></div>
+					<div class="col-3 col-sm-2 col-lg-1"><p>D</p></div>
+					<div class="col-2 col-lg-1 d-none d-sm-block"><p>1735</p></div>
+					<div class="col-3 col-lg-2 d-none d-sm-block"><p>Samuel Knight</p></div>
+					<div class="col-5 d-none d-lg-block text-center"><p>SAMUEL KNIGHT FECIT 1735</p></div>
+			
+					<div class="col-3 col-sm-1"><p>4</p></div>
+					<div class="col-3 col-sm-2 col-lg-1"><p>8 0 26</p></div>
+					<div class="col-3 col-sm-2 col-lg-1"><p>34&quot;</p></div>
+					<div class="col-3 col-sm-2 col-lg-1"><p>C</p></div>
+					<div class="col-2 col-lg-1 d-none d-sm-block"><p>1735</p></div>
+					<div class="col-3 col-lg-2 d-none d-sm-block"><p>Samuel Knight</p></div>
+					<div class="col-5 d-none d-lg-block text-center"><p>S K 1735</p></div>
+			
+					<div class="col-3 col-sm-1"><p>5</p></div>
+					<div class="col-3 col-sm-2 col-lg-1"><p>9 0 15</p></div>
+					<div class="col-3 col-sm-2 col-lg-1"><p>36&frac12;&quot;</p></div>
+					<div class="col-3 col-sm-2 col-lg-1"><p>B&#9837;</p></div>
+					<div class="col-2 col-lg-1 d-none d-sm-block"><p>1735</p></div>
+					<div class="col-3 col-lg-2 d-none d-sm-block"><p>Samuel Knight</p></div>
+					<div class="col-5 d-none d-lg-block text-center">
+						<p>MAY LOUE &amp; UNITY BE WITHOUT LIMITATION<br/>
+						S KNIGHT FECIT 1735</p>
+					</div>
+			
+					<div class="col-3 col-sm-1"><p>6</p></div>
+					<div class="col-3 col-sm-2 col-lg-1"><p>10 0 23</p></div>
+					<div class="col-3 col-sm-2 col-lg-1"><p>38&frac14;&quot;</p></div>
+					<div class="col-3 col-sm-2 col-lg-1"><p>A</p></div>
+					<div class="col-2 col-lg-1 d-none d-sm-block"><p>1735</p></div>
+					<div class="col-3 col-lg-2 d-none d-sm-block"><p>Samuel Knight</p></div>
+					<div class="col-5 d-none d-lg-block text-center"><p>THIS PEAL OF TWELEF BELLS BEGUN TO BE CAST IN ANNO DOM. 1734 &amp; COMPLEATED IN AD 1735<p></div>
+			
+					<div class="col-3 col-sm-1"><p>7</p></div>
+					<div class="col-3 col-sm-2 col-lg-1"><p>13 0 0</p></div>
+					<div class="col-3 col-sm-2 col-lg-1"><p>41&quot;</p></div>
+					<div class="col-3 col-sm-2 col-lg-1"><p>G</p></div>
+					<div class="col-2 col-lg-1 d-none d-sm-block"><p>2016</p></div>
+					<div class="col-3 col-lg-2 d-none d-sm-block"><p>John Taylor &amp; Co</p></div>
+					<div class="col-5 d-none d-lg-block text-center">
+						<p>SAMUEL KNIGHT FECIT 1734<br/>
+						RECAST 1931 MEARS &amp; STAINBANK</p>
+					</div>
+			
+					<div class="col-3 col-sm-1"><p>8</p></div>
+					<div class="col-3 col-sm-2 col-lg-1"><p>14 2 25</p></div>
+					<div class="col-3 col-sm-2 col-lg-1"><p>45&quot;</p></div>
+					<div class="col-3 col-sm-2 col-lg-1"><p>F</p></div>
+					<div class="col-2 col-lg-1 d-none d-sm-block"><p>1735</p></div>
+					<div class="col-3 col-lg-2 d-none d-sm-block"><p>Samuel Knight</p></div>
+					<div class="col-5 d-none d-lg-block text-center">
+						<p>IAMES &amp; ELIZABETH GARDNER<br/>
+						SAMUEL KNIGHT PERFORMED RIGHT WELL<br/>
+						WHEN HE RECAST ME DOWSABELL 1735</p>
+					</div>
+			
+					<div class="col-3 col-sm-1"><p>9</p></div>
+					<div class="col-3 col-sm-2 col-lg-1"><p>17 0 17</p></div>
+					<div class="col-3 col-sm-2 col-lg-1"><p>47&quot;</p></div>
+					<div class="col-3 col-sm-2 col-lg-1"><p>E&#9837;</p></div>
+					<div class="col-2 col-lg-1 d-none d-sm-block"><p>1735</p></div>
+					<div class="col-3 col-lg-2 d-none d-sm-block"><p>Samuel Knight</p></div>
+					<div class="col-5 d-none d-lg-block text-center"><p>IOHN KENT THOS GARDNER IOHN PILLON HENRY FARMER FRANCES HALL CHARLES WHARTON CHURCHWARDENS 1735</p></div>
+			
+					<div class="col-3 col-sm-1"><p>10</p></div>
+					<div class="col-3 col-sm-2 col-lg-1"><p>22 0 0</p></div>
+					<div class="col-3 col-sm-2 col-lg-1"><p>51&quot;</p></div>
+					<div class="col-3 col-sm-2 col-lg-1"><p>D</p></div>
+					<div class="col-2 col-lg-1 d-none d-sm-block"><p>1844</p></div>
+					<div class="col-3 col-lg-2 d-none d-sm-block"><p>Charles &amp; George Mears</p></div>
+					<div class="col-5 d-none d-lg-block text-center">
+						<p>C &amp; G MEARS FOUNDERS LONDON<br/>
+						RECAST BY SUBSCRIPTION AD 1844<br/>
+						REVERAND W CURLING &amp; REVERAND S BENSON CHAPLAINS.<br/>
+						W. WATERS J. DREWITT R. DOWNS J. GLOVER J. SUTTON J. MONNERY WARDENS</p>
+					</div>
+			
+					<div class="col-3 col-sm-1"><p>11</p></div>
+					<div class="col-3 col-sm-2 col-lg-1"><p>28 2 1</p></div>
+					<div class="col-3 col-sm-2 col-lg-1"><p>58&quot;</p></div>
+					<div class="col-3 col-sm-2 col-lg-1"><p>C</p></div>
+					<div class="col-2 col-lg-1 d-none d-sm-block"><p>1820</p></div>
+					<div class="col-3 col-lg-2 d-none d-sm-block"><p>Thomas Mears</p></div>
+					<div class="col-5 d-none d-lg-block text-center">
+						<p>JOHN SMITH BELL WARDEN<br/>
+						WILLIAM DENIGH GREAT ACCOUNT JAMES PARSLEY GENERAL POOR.<br/>
+						JOHN JEPSON COLLEGE WARDEN. JAMES BEADMAN NEWCOMENS. EDWARD SANDELL YOUNG SPRAT &amp; JACKSON.<br/>
+						T MEARS OF LONDON FECIT 1820</p>
+					</div>
+			
+					<div class="col-3 col-sm-1"><p>12</p></div>
+					<div class="col-3 col-sm-2 col-lg-1"><p>48 3 1</p></div>
+					<div class="col-3 col-sm-2 col-lg-1"><p>64&quot;</p></div>
+					<div class="col-3 col-sm-2 col-lg-1"><p>B&#9837;</p></div>
+					<div class="col-2 col-lg-1 d-none d-sm-block"><p>2016</p></div>
+					<div class="col-3 col-lg-2 d-none d-sm-block"><p>John Taylor &amp; Co</p></div>
+					<div class="col-5 d-none d-lg-block text-center">
+						<p>SAMUEL KNIGHT FECIT 1734<br/>
+						A+M+D+G+<br/>
+						MEARS AND STAINBANK REMADE ME AS THE GIFT OF RICHARD WHITE FOR SOUTHWARK CATHEDRAL TO COMMEMORATE THE HAPPY REIGN OF KING EDWARD VII<br/>
+						ANNO. DOM. MDCCCCXI<br/>
+						+EDWARD TALBOT D.D. BISHOP+</p>
+					</div>
+			
+					<div class="col-3 col-sm-1"><p>Peter</p></div>
+					<div class="col-3 col-sm-2 col-lg-1"><p>5 3 8</p></div>
+					<div class="col-3 col-sm-2 col-lg-1"><p>30&frac34;&quot;</p></div>
+					<div class="col-3 col-sm-2 col-lg-1"><p>D</p></div>
+					<div class="col-2 col-lg-1 d-none d-sm-block"><p>1839</p></div>
+					<div class="col-3 col-lg-2 d-none d-sm-block"><p>Thomas II Mears</p></div>
+					<div class="col-5 d-none d-lg-block text-center">
+						<p>THOMAS MEARS FOUNDERS LONDON<br/>
+						ST. PETERS CHURCH SOUTHWARK<br/>
+						CHRISTOPHER EDMONDS ARCHITECT ERECTED AD 1838/9</p>
+					</div>
+				</div>
+			</div>
+			<div class="row">
+				<div class="col-4 col-md-3 col-lg-2">
+					<a href="#bells">
+						<p>The current bells</p>
+					</a>
+				</div>
+				<div class="col-5 col-sm-4 col-md-3 col-xl-2">
+					<a href="#history">
+						<p>A History of the Bells</p>
+					</a>
+				</div>
+			</div>
+			<div class="row">
+				<h1 id="sharp2">A new bell for Southwark Cathedral</h1>
+				<h2>Jim Prior Memorial</h2>
+				<p>Southwark Cathedral now has a sharp second, enabling a light octave (tenor 15cwt in F) to be rung. The new bell, commissioned to commemorate the Diocesan Centenary and as a memorial to the late Jim Prior, was cast and installed by Hayward Mills Associates in May 2005. The dedication took place as part of a great centenary celebration on May 14<sup>th</sup>, which also coincided with the Surrey Association's 125<sup>th</sup> anniversary.</p>
+				<div class="row">
+					<div class="col-6 col-md-4 col-lg-3 col-xxl-2 p-2"><img class="centered" src="./images/tnjpb1.jpg"/></div>
+					<div class="col-6 col-md-4 col-lg-3 col-xxl-2 p-2"><img class="centered" src="./images/tnjpb2.jpg"/></div>
+					<div class="col-6 col-md-4 col-lg-3 col-xxl-2 p-2"><img class="centered" src="./images/tnjpb3.jpg"/></div>
+					<div class="col-6 col-md-4 col-lg-3 col-xxl-2 p-2"><img class="centered" src="./images/tnjpb4.jpg"/></div>
+					<div class="col-6 col-md-4 col-lg-3 col-xxl-2 p-2"><img class="centered" src="./images/tnjpb5.jpg"/></div>
+					<div class="col-6 col-md-4 col-lg-3 col-xxl-2 p-2"><img class="centered" src="./images/tnjpb6.jpg"/></div>
+					<div class="col-6 col-md-4 col-lg-3 col-xxl-2 p-2"><img class="centered" src="./images/tnjpb7.jpg"/></div>
+					<div class="col-6 col-md-4 col-lg-3 col-xxl-2 p-2"><img class="centered" src="./images/tnjpb8.jpg"/></div>
+					<div class="col-6 col-md-4 col-lg-3 col-xxl-2 p-2"><img class="centered" src="./images/tnjpb9.jpg"/></div>
+					<div class="col-6 col-md-4 col-lg-3 col-xxl-2 p-2"><img class="centered" src="./images/tnjpb10.jpg"/></div>
+					<div class="col-6 col-md-4 col-lg-3 col-xxl-2 p-2"><img class="centered" src="./images/tnjpb11.jpg"/></div>
+					<div class="col-6 col-md-4 col-lg-3 col-xxl-2 p-2"><img class="centered" src="./images/tnjpb12.jpg"/></div>
+					<div class="col-6 col-md-4 col-lg-3 col-xxl-2 p-2"><img class="centered" src="./images/tnjpb13.jpg"/></div>
+					<div class="col-6 col-md-4 col-lg-3 col-xxl-2 p-2"><img class="centered" src="./images/tnjpb14.jpg"/></div>
+					<div class="col-6 col-md-4 col-lg-3 col-xxl-2 p-2"><img class="centered" src="./images/tnjpb15.jpg"/></div>
+					<div class="col-6 col-md-4 col-lg-3 col-xxl-2 p-2"><img class="centered" src="./images/tnjpb16.jpg"/></div>
+					<div class="col-6 col-md-4 col-lg-3 col-xxl-2 p-2"><img class="centered" src="./images/tnjpb17.jpg"/></div>
+					<div class="col-6 col-md-4 col-lg-3 col-xxl-2 p-2"><img class="centered" src="./images/tnjpb18.jpg"/></div>
+					<div class="col-6 col-md-4 col-lg-3 col-xxl-2 p-2"><img class="centered" src="./images/tnjpb19.jpg"/></div>
+					<div class="col-6 col-md-4 col-lg-3 col-xxl-2 p-2"><img class="centered" src="./images/tnjpb20.jpg"/></div>
+				</div>
+				<h2>Jim Prior</h2>
+				<p>For the last dozen or so years of his life, Jim was a regular member of the Cathedral band. One of the last events he attended, a few weeks before his death in 1994, was the Southwark ringers' annual dinner. But Jim's connection with ringing at Southwark went back for more than 60 years.</p>
+				<p>In the 1930's with his contemporaries including Jack Waugh, George Cecil and Len and Tom Fox, the &quot;Stepney Boys&quot;, Jim took part in many peals at Southwark, Jim becoming the youngest person to ring the (then) 50 cwt tenor.</p>
+				<p>After the war Jim was a very active member of the Ancient Society of College Youths, being elected as Master in 1951 and 1959. Due to the war losses of many of London's rings, and the dilapidated state of others, Southwark was very much a focal point for London ringers. Following their rehanging in 1947, Southwark bells were available for monthly peal attempts. The College Youths had six of these and the others were shared among the London County, Surrey, Kent and Middlesex Associations. Of the first 100 12-bell peals rung in London after the war, about 80 were at Southwark. Jim was very much a part of this scene, frequently being called upon to ring in the other associations' peals as well as those rung by the College Youths.</p>
+				<p>Jim then served the College Youths as secretary from 1965 to 1982. Following his retirement from this office he became closely involved with the London County, which he had served as a district officer in the 1930's, and Surrey Associations and became a well-known and respected elder statesman. It was during this period that he became a full-time and much valued member of the local band at Southwark. On occasions when we needed to ring the front eight, Jim always lamented the fact that we did not have a sharp second and, following his death, the idea of installing one in his memory became a project which has now come to fruition.</p>
+			</div>
+			<div class="row">
+				<div class="col-4 col-md-3 col-lg-2">
+					<a href="#bells">
+						<p>The current bells</p>
+					</a>
+				</div>
+				<div class="col-4 col-sm-3 col-md-2">
+					<a href="#sharp2">
+						<p>The sharp 2<sup>nd</sup></p>
+					</a>
+				</div>
+			</div>
+			<div class="row">
+				<h1 id="history">History of Southwark Cathedral Tower and Bells</h1>
+				<p>Most of the text of this page is taken from The Bells of Southwark by Nigel Pointer.</p>
+				<h2>St Saviour's Church, Southwark</h2>
+				<div class="row">
+					<div class="col">
+						<figure class="figure float-end">
+							<img src="./images/tower.jpg" alt="The Cathedral from the North"/>
+							<figcaption class="figure-caption">The Cathedral from the North.</figcaption>
+						</figure>
+						<p>The history of St Saviour's goes back for over a thousand years. There was a church on the site of the present cathedral long before the Conquest, inhabited by a house of sisters, founded by a maiden named Mary. Reliable, documented history, however, does not begin until 1106, when Bishop Gifford built a priory church for Augustinian canons. This first building was sadly destroyed by fire in 1212, and was replaced by another built during the period 1207-13. The retrochoir (behind the magnificent altar screen) still remains from this church, saved from decay by architect George Gwilt in 1833. Building of the tower commenced in 1310, but was not completed until 1400, when the transepts were added. These were also remodelled later.</p>
+						<p>The priory was dissolved in 1649, and the church would have remained unused but for the efforts of Stephen Gardner, Bishop of Winchester (in whose diocese Southwark then was). He arranged for the parishioners of the two parish churches, St Mary Magdalene and St Margaret's, to lease the church from the Crown for the sum of &pound;50 per annum. It became the church for the united parishes, and was given the name of St Saviour's. The lease, which was first granted in 1540 was renewed until 1614, when the parishioners purchased the church and rectory outright for &pound;800.</p>
+						<p>During the 19<sup>th</sup> century, Southwark became overcrowded, and poverty was rife. The nave of the church collapsed and was replaced by a new structure which had only one advantage : it was cheap. When it became clear that this was not sufficient to serve the growing community, the only possible course of action was to rebuild the nave again. Somehow the money was raised, and Sir Arthur Blomfield was appointed architect, chiefly because of his signature style of Early English grace. The nave was completed by 1900, and benefactors were found to give all the fittings. St Saviour's church was consecrated as Southwark Cathedral in 1905.</p>
+					</div>
+				</div>
+				<h2>The Tower</h2>
+				<div class="row">
+					<div class="col">
+						<figure class="figure float-end">
+							<img src="./images/view-nw.jpg" alt="View North-west from the top of the tower"/>
+							<figcaption class="figure-caption">View North-west from the top of the tower.</figcaption>
+						</figure>
+						<p>The tower, as we have previously seen, was begun in 1310, when the four massive Norman piers were erected. The top two tiers of the tower were built by Bishop Fox of Winchester between 1520 and 1528. Each stage has two large windows on each side. The upper stage is surmounted by an embattled parapet, formed of alternate panels of dark flint and white stone. Octagonal, crocketted pinnacles, topped with vanes, rise from each of the four angles. The vanes were added by George Gwilt when the tower was restored in 1818, replacing the originals of 1689.</p>
+						<p>The tower itself is 35 feet square, and rises to a height of 163 feet six inches, including the 34 foot pinnacles. Let us begin at the bottom. The entrance is in the north-east pier; a stone spiral staircase of 97 steps leads to a gallery of small columns, commanding splendid views of the chancel and High Altar. The ceiling of the chancel crossing was beautifully restored in 1976 to include some of the bosses from the old nave ceiling of 1469. From the gallery, we move into the roof space above the nave, then up the straight wooden staircase into a small room above the chancel crossing. This room was the highest point of the original tower, completed around 1400. In those days it would have been the belfry, and also supported the faces of the first clock, the movements for which were in the gallery below. The room now accommodates only the pendulum of the clock and the winding mechanism for the great candelabra of 1680. As we climb the wooden spiral staircase, we reach the door to the spacious, panelled ringing room, and from there to the belfry. Climbing still further brings us to the viewing platform into the bell chamber, immediately above the tenor bell. Another few steps and we emerge onto the leaded roof, 166 feet from the ground, having climbed 208 steps. A clear day provides spectacular views of London, with many City landmarks clearly visible.</p>
+					</div>
+				</div>
+				<h2>The Original Bells</h2>
+				<p>Little is known of the history of the first peal of bells to be hung in the tower. According to the earliest available records, the original peal numbered seven, and until 1424 the weights and names were as follows:</p>
+				<div class="row text-center">
+					<div class="col-12 col-lg-6">
+						<div class="row">
+							<div class="col-4"><p>Bell</p></div>
+							<div class="col-4"><p>Name</p></div>
+							<div class="col-4"><p>Weight (cwt qr lb)</p></div>
+			
+							<div class="col-4"><p>1</p></div>
+							<div class="col-4"><p>St Nicholas</p></div>
+							<div class="col-4"><p>5 2 19</p></div>
+			
+							<div class="col-4"><p>2</p></div>
+							<div class="col-4"><p>Vincent</p></div>
+							<div class="col-4"><p>12 0 21</p></div>
+			
+							<div class="col-4"><p>3</p></div>
+							<div class="col-4"><p>St Lawrence</p></div>
+							<div class="col-4"><p>13 0 8</p></div>
+			
+							<div class="col-4"><p>4</p></div>
+							<div class="col-4"><p>Anna Maria</p></div>
+							<div class="col-4"><p>15 0 9</p></div>
+						</div>
+					</div>
+					<div class="col-12 col-lg-6">
+						<div class="row">
+							<div class="col-4 d-none d-lg-block"><p>Bell</p></div>
+							<div class="col-4 d-none d-lg-block"><p>Name</p></div>
+							<div class="col-4 d-none d-lg-block"><p>Weight (cwt qr lb)</p></div>
+			
+							<div class="col-4"><p>5</p></div>
+							<div class="col-4"><p>Stephen</p></div>
+							<div class="col-4"><p>19 3 7</p></div>
+			
+							<div class="col-4"><p>6</p></div>
+							<div class="col-4"><p>Maria</p></div>
+							<div class="col-4"><p>27 3 13</p></div>
+			
+							<div class="col-4"><p>7</p></div>
+							<div class="col-4"><p>Augustus</p></div>
+							<div class="col-4"><p>38 0 7</p></div>
+						</div>
+					</div>
+				</div>
+				<h2>The Augmentation in 1424</h2>
+				<p>At this time, the marriage of Bishop Henry Beaufort's niece, Joan, and James 1<sup>st</sup> of Scotland took place. To mark the occasion, the prior, Henry Werkeworth, had the bells recast and augmented. The new bells were heavier than before, and some (though not all) of their names were changed:</p>
+				<div class="row text-center">
+					<div class="col-12 col-lg-6">
+						<div class="row">
+							<div class="col-4"><p>Bell</p></div>
+							<div class="col-4"><p>Name</p></div>
+							<div class="col-4"><p>Weight (cwt lb)</p></div>
+			
+							<div class="col-4"><p>1</p></div>
+							<div class="col-4"><p>Christ</p></div>
+							<div class="col-4"><p>5 28</p></div>
+			
+							<div class="col-4"><p>2</p></div>
+							<div class="col-4"><p>St John the Evangelist</p></div>
+							<div class="col-4"><p>64 score 9</p></div>
+			
+							<div class="col-4"><p>3</p></div>
+							<div class="col-4"><p>All Saints</p></div>
+							<div class="col-4"><p>10 4</p></div>
+			
+							<div class="col-4"><p>4</p></div>
+							<div class="col-4"><p>Gabriel</p></div>
+							<div class="col-4"><p>12 35</p></div>
+						</div>
+					</div>
+					<div class="col-12 col-lg-6">
+						<div class="row">
+							<div class="col-4 d-none d-lg-block"><p>Bell</p></div>
+							<div class="col-4 d-none d-lg-block"><p>Name</p></div>
+							<div class="col-4 d-none d-lg-block"><p>Weight (cwt lb)</p></div>
+			
+							<div class="col-4"><p>5</p></div>
+							<div class="col-4"><p>St Lawrence</p></div>
+							<div class="col-4"><p>194 score 3</p></div>
+			
+							<div class="col-4"><p>6</p></div>
+							<div class="col-4"><p>Augustine</p></div>
+							<div class="col-4"><p>2M2&frac34; 21</p></div>
+			
+							<div class="col-4"><p>7</p></div>
+							<div class="col-4"><p>Mary</p></div>
+							<div class="col-4"><p>3M7&frac14; 10</p></div>
+			
+							<div class="col-4"><p>8</p></div>
+							<div class="col-4"><p>St Trinity</p></div>
+							<div class="col-4"><p>Miiij 9</p></div>
+						</div>
+					</div>
+				</div>
+				<p>It is not known whether these bells formed a ringing peal of eight, though it is considered unlikely. If they did, however, they would have been the first octave ever hung in a London church, and probably the first in all England.</p>
+				<p>An inventory of the goods and ornaments of the church in 1548 records the fact that there were then &quot;vj belles hanging in the steeple with a litell bell&quot;, while a later inventory gives &quot;vj belles of accorde and one small bell, which belles the parysshe bought of the late kinge of ffamouse memory Kinge Henry the eight at the purchesinge of the hole Churche&quot;.</p>
+				<p>From this, it would appear that only six of Prior Werkeworth's bells formed a ring; the other two were saunce bells of which the parish bought only one - in 1540 when the church was leased from the King for the use of the parish. The bells and many other church possessions were bought at this time.</p>
+				<h2>The Completed Octave</h2>
+				<p>Whether or not Prior Werkeworth's bells formed a true ring of eight, the octave was certainly completed by the seventeenth century. Historian John Aubrey, in his History of Surrey (1673) records that there were &quot;In the tower eight tuneable bells, on them several modern inscriptions of the times of their being cast; but on the fifth is this old one put on a bell placed here by Prior Wentworth&quot; (<em>sic</em>.):</p>
+				<p class="text-center">Consonat ecce pia campana vocata Maria</p>
+				<p class="text-center">Quam Prior Henriccus Wentworth sibi fecit amicam</p>
+				<p>Aubrey also noted that the fourth bell bore the date MCCCCXCIV (1494), so at least two fifteenth century bells survived until 1734. We know that these bells rang out in 1577, when Queen Elizabeth I attended a wedding at nearby Winchester Palace. The tenor of this ring weighed 46 cwt, 3 qrs., 21 lbs.</p>
+				<p>Three historic ringing feats are also believed to have been performed on these bells. The first, which is the earliest account of change ringing in the tower, was on 18<sup>th</sup> November 1684. The Society of College Youths are said to have rung three extents on the largest six bells; one each of Oxford Treble Bob, College Single and Oxford Bob. At the time, this was the longest piece of ringing that had been performed anywhere without stopping. Although there is no contemporary record of this piece of ringing, it had certainly been recorded by 1738, and is almost certainly genuine. (The occasion was commemorated with a repeat performance, also on the back six, exactly 300 years later, using the same methods).</p>
+				<p>The second, which we can verify, was the first peal on the old octave, 5040 Bob Triples, rung on 19<sup>th</sup> December 1730. The band were again members of the Society of College Youths, and the peal was composed and conducted by Benjamin Annable It is also believed that a second peal was rung on these bells, on 25<sup>th</sup> March 1732, again of Bob Triples, by the City Youths. Unfortunately, no information is available about this performance.</p>
+				<h2>The Samuel Knight Twelve</h2>
+				<div class="row">
+					<div class="col">
+						<figure class="figure float-end">
+							<img src="./images/bells123.jpg" alt="The front bells"/>
+							<figcaption class="figure-caption">The front bells.</figcaption>
+						</figure>
+						<p>Late in the seventeenth century, the authorities of St Saviour's church were clearly beginning to consider the possibility of augmenting the bells. The guide to the history of church bells in Worcestershire states that Mr. Prattington of Great Malvern &quot;has a note dated 1746, stating that &quot;The Tower [Great Malvern] has Bells remaining in it; 3 others, as I was informed by the Clark, were sold some 50 or 60 years ago to St Mary Overy's church in London&quot;&quot; No other record of this transaction can be found, so it can only be assumed that, if indeed it took place, the metal from the Malvern bells was melted down as scrap to provide for the new twelve at Southwark.</p>
+						<p>Little happened then to the bells until 1734, when Thomas Gardner was churchwarden of St Saviour's. It is not known (though legend claims so) whethe he was the same Thomas Gardiner who was elected a member of the College Youths in 1713. Either way, Gardner and his family were very interested in the bells, and a scheme was set in motion to recast the old eight into a heavy ring of twelve. The work was given to Samuel Knight of Holborn. Knight was the last of a long line of bellfounders who started work at Reading in 1518, the first being William Knight. His bells, though excellent in tone, appear to be very rough castings. It seems, however, that he was not as successful at casting larger bells. Although he cast several heavy rings, the tenor in each peal has subsequently needed replacement. Southwark's was the last of Knight's tenors to survive. When asked to carry out the work, Knight set up his foundry for the job in Winchester Yard, immediately next to the church. The parish itself had to pay for the new metal, presumably because Knight did not have the necessary capital to buy so much bell metal.</p>
+						<p>The massive frame for Southwark's new bells (still in situ after some 260 years of use) was made by Robert Catlin (1709-51), a lifelong friend of Samuel Knight. Indeed Knight made Catlin his executor, and left the business to him when he died in 1739, just four years after the completion of the new twelve at Southwark.</p>
+					</div>
+				</div>
+				<p>Details of the new twelve were as follows:</p>
+				<div class="row text-center">
+					<div class="col-12 col-md-6">
+						<div class="row">
+							<div class="col-6"><p>Bell</p></div>
+							<div class="col-6"><p>Weight (cwt qr lb)</p></div>
+			
+							<div class="col-6"><p>Treble</p></div>
+							<div class="col-6"><p>7 1 20</p></div>
+			
+							<div class="col-6"><p>2</p></div>
+							<div class="col-6"><p>7 3 20</p></div>
+			
+							<div class="col-6"><p>3</p></div>
+							<div class="col-6"><p>7 3 0</p></div>
+			
+							<div class="col-6"><p>4</p></div>
+							<div class="col-6"><p>9 0 10</p></div>
+			
+							<div class="col-6"><p>5</p></div>
+							<div class="col-6"><p>10 0 14</p></div>
+			
+							<div class="col-6"><p>6</p></div>
+							<div class="col-6"><p>11 0 16</p></div>
+						</div>
+					</div>
+					<div class="col-12 col-md-6">
+						<div class="row">
+							<div class="col-6 d-none d-md-block"><p>Bell</p></div>
+							<div class="col-6 d-none d-md-block"><p>Weight (cwt qr lb)</p></div>
+			
+							<div class="col-6"><p>7</p></div>
+							<div class="col-6"><p>13 2 4</p></div>
+			
+							<div class="col-6"><p>8</p></div>
+							<div class="col-6"><p>17 1 12</p></div>
+			
+							<div class="col-6"><p>9</p></div>
+							<div class="col-6"><p>19 0 21</p></div>
+			
+							<div class="col-6"><p>10</p></div>
+							<div class="col-6"><p>25 3 21</p></div>
+			
+							<div class="col-6"><p>11</p></div>
+							<div class="col-6"><p>34 1 2</p></div>
+			
+							<div class="col-6"><p>Tenor</p></div>
+							<div class="col-6"><p>51 2 0</p></div>
+						</div>
+					</div>
+				</div>
+				<p>The balance sheet presented by Knight at the completion of his work was as follows:</p>
+				<div class="row">
+					<div class="col-9">&nbsp;</div>
+					<div class="col-1"><p>&pound;</p></div><div class="col-1"><p>s.</p></div><div class="col-1"><p>d.</p></div>
+			
+					<div class="col-9"><p>To cash collected of subscribers</p></div>
+					<div class="col-1"><p>496</p></div><div class="col-1"><p>13</p></div><div class="col-1"><p>6</p></div>
+			
+					<div class="col-9"><p>To 8cwt 2qrs 2lbs new metal sold to Messrs. Knight and Co at &pound;5 per cwt</p></div>
+					<div class="col-1"><p>43</p></div><div class="col-1"><p>9</p></div><div class="col-1"><p>8</p></div>
+			
+					<div class="col-9"><p>To 1cwt 2qrs 26lbs copper to John King at 11d lb</p></div>
+					<div class="col-1"><p>8</p></div><div class="col-1"><p>17</p></div><div class="col-1"><p>10</p></div>
+			
+					<div class="col-9"><p>Balance due to the Wardens</p></div>
+					<div class="col-1"><p><u>80</p></div><div class="col-1"><p>0</p></div><div class="col-1"><p>7</u></p></div>
+			
+					<div class="col-9">&nbsp;</div>
+					<div class="col-1"><p><u>629</p></div><div class="col-1"><p>1</p></div><div class="col-1"><p>7</u></p></div>
+			
+					<div class="col-9">&nbsp;</div>
+					<div class="col-9">&nbsp;</div>
+			
+					<div class="col-9">&nbsp;</div>
+					<div class="col-1"><p>&pound;</p></div><div class="col-1"><p>s.</p></div><div class="col-1"><p>d.</p></div>
+			
+					<div class="col-9"><p>By William Skelton for charge of a faculty</p></div>
+					<div class="col-1"><p>8</p></div><div class="col-1"><p>17</p></div><div class="col-1"><p>0</p></div>
+			
+					<div class="col-9"><p>Sundry charges at taking security at contracting</p></div>
+					<div class="col-1"><p>5</p></div><div class="col-1"><p>9</p></div><div class="col-1"><p>10</p></div>
+			
+					<div class="col-9"><p>By Thomas Briggs for copper to make new metal</p></div>
+					<div class="col-1"><p>125</p></div><div class="col-1"><p>12</p></div><div class="col-1"><p>0</p></div>
+			
+					<div class="col-9"><p>By Mr. William Clarke for 8cwt 1qr 11lb of fine tin at &pound;4 per cwt</p></div>
+					<div class="col-1"><p>33</p></div><div class="col-1"><p>8</p></div><div class="col-1"><p>0</p></div>
+			
+					<div class="col-9"><p>By cartage to weighing</p></div>
+					<div class="col-1">&nbsp;</div><div class="col-1"><p>4</p></div><div class="col-1"><p>6</p></div>
+			
+					<div class="col-9"><p>Labour etc.</p></div>
+					<div class="col-1">&nbsp;</div><div class="col-1"><p>5</p></div><div class="col-1"><p>0</p></div>
+			
+					<div class="col-9"><p>For one chauldron coals to heat the new metal</p></div>
+					<div class="col-1"><p>1</p></div><div class="col-1"><p>11</p></div><div class="col-1"><p>0</p></div>
+			
+					<div class="col-9"><p>By copper company for 4cwt of metal low</p></div>
+					<div class="col-1"><p>16</p></div><div class="col-1"><p>1</p></div><div class="col-1"><p>7</p></div>
+			
+					<div class="col-9"><p>By ditto for fine new metal</p></div>
+					<div class="col-1"><p>202</p></div><div class="col-1"><p>12</p></div><div class="col-1"><p>8</p></div>
+			
+					<div class="col-9">By Knight and Co. for contract for casting and hanging the bells</div>
+					<div class="col-1"><p><u>235</p></div><div class="col-1"><p>0</p></div><div class="col-1"><p>0</u></p></div>
+			
+					<div class="col-9">&nbsp;</div>
+					<div class="col-1"><p><u>629</p></div><div class="col-1"><p>1</p></div><div class="col-1"><p>7</u></p></div>
+				</div>
+				<p>Knight also added to his balance sheet that the old peal of eight weighed a total of 155 cwt, 1 qtr, 20 lb. He allowed 3 lbs per cwt for waste in casting, losing a total of 4cwt 0qrs 18lb. This left him with 151 cwt, 1 qr, 7 lb. In order to cast the new twelve, total weight 215-1-9, he therefore needed to buy 64 cwt, 7 lb of new bell metal.</p>
+				<h2>Subsequent Work on the Bells</h2>
+				<p>Since 1735, four of Southwark's bells have needed to be recast. The 11<sup>th</sup> was the first, in 1820, only 85 years after it was hung. Next came the 10<sup>th</sup> in 1844, the tenor in 1910 and the 7<sup>th</sup> in 1931. It seems a shame that once again Knight's big-bell casting appeared to let him down.</p>
+				<p>In 1910, when the tenor was recast, a major overhaul was carried out. All eleven bells, plus the new tenor, were re-hung with all new fittings. The six largest bells were fitted with cast iron headstocks, and the remainder with elm. The frame was also strengthened with tie bolts and angle plates. A previous attempt at strengthening had been the insertion of chain ties of cast iron, &quot;applied for the security of this tower, September 1819.&quot; This unique device, some fifteen feet above the bell frame, appears to be a forerunner of the modern ring-beam.</p>
+				<p>During the early part of the Second World War, the bells were lowered to the ground and stored in the South transept as a precaution. Happily, the cathedral escaped major damage from enemy action. After the war, the bells were cleaned, tuned and re-hung with new gudgeons and ball bearings. This work was financed by the Friends of Southwark Cathedral.</p>
+				<p>In 1965, the six smallest bells were fitted with cast iron headstocks and new independent staples were fitted to all the clappers All these various works have been carried out by the Whitechapel Bell Foundry.</p>
+				<h2>Sharp Second</h2>
+				<p>The Sharp Second, cast and installed by Hayward Mills Associates, was added in May 2005 in memory of James G A Prior. <a href="sharp2.html">Click here</a> for more details.</p>
+				<h2>St Peter' Bell</h2>
+				<div class="row">
+					<div class="col">
+						<figure class="figure float-end">
+							<img src="./images/peter.jpg" alt="St Peter's Bell"/>
+							<figcaption class="figure-caption">St Peter's Bell.</figcaption>
+						</figure>
+						<p>The tower also contains a fourteenth bell, &quot;Peter&quot;, originally one of two cast by Thomas Mears in 1838/9 for St Peter's church, Sumner Street, Southwark, which was bombed in 1940.</p>
+						<p>The bell, which weighs approximately 6 cwt and sounds the note C, was hoisted to the belfry in 1952, and hung dead in a separate framework three years later. Around 1980 it was fitted with a solenoid chiming mechanism which is activated by the vergers and is chimed for mid-week services and those on Sundays for which there is no ringing.</p>
+						<p>Until the 1970s it was chimed from a rope that descended to the Vice-Provost's stall. In the 1960s, the late Monty Meyer once managed to get himself locked in the Cathedral after a practice and summoned help by chiming the bell until it was heard by &quot;Woody&quot;, one of the vergers, who was in the pub with the ringers and, upon hearing it, returned to the Cathedral and let Monty out!</p>
+					</div>
+				</div>
+			</div>
+			<div class="row">
+				<div class="col-4 col-md-3 col-lg-2">
+					<a href="#bells">
+						<p>The current bells</p>
+					</a>
+				</div>
+				<div class="col-4 col-sm-3 col-md-2">
+					<a href="#sharp2">
+						<p>The sharp 2<sup>nd</sup></p>
+					</a>
+				</div>
+				<div class="col-5 col-sm-4 col-md-3 col-xl-2">
+					<a href="#history">
+						<p>A History of the Bells</p>
+					</a>
+				</div>
+			</div>
+		</div>
+		<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js" integrity="sha384-geWF76RCwLtnZ8qwWowPQNguL3RmwHVBC9FhGdlKrxdiJJigb/j/68SIy3Te4Bkz" crossorigin="anonymous"></script>
+		<script src="https://code.jquery.com/jquery-3.7.0.min.js" integrity="sha256-2Pmvv0kuTBOenSvLm6bvfBSSHrUJ+3A7x6P5Ebd07/g=" crossorigin="anonymous"></script>
+		<script src="./debug_js/debug_javascript.js"></script>
+
+		<div class="d-none" gen="1796655446.8936713"></div>
+	</body>
+</html>

@@ -1,0 +1,53 @@
+:root {
+	--site-background: #F9F8F8;
+	--site-text: #272838;
+	--site-links: #7E7F9A;
+	--site-highlight-1: #EB9486;
+	--site-highlight-2: #F3DE8A;
+}
+body, nav {
+	background-color: var(--site-background);
+	color: var(--site-text);
+}
+a {
+	color: var(--site-links);
+}
+nav {
+	margin: 10px;
+	opacity: 0.9;
+	font-weight: bold;
+}
+.navbar-brand img {
+	height: 40px;
+}
+.background-image {
+	background-position: center;
+	background-size: contain;
+	background-repeat: no-repeat;
+}
+.background-front {
+	text-align: center;
+	color: var(--site-background);
+}
+nav {
+	border-radius: 5px;
+}
+.index-box {
+	height: 100%;
+}
+.index-box a {
+	text-decoration: none;
+	color: var(--site-text);
+}
+.index-box-1 {
+	background-color: var(--site-highlight-1);
+}
+.index-box-1 a:hover {
+	background-color: var(--site-highlight-2);
+}
+.index-box-2 {
+	background-color: var(--site-highlight-2);
+}
+.index-box-2 a:hover {
+	background-color: var(--site-highlight-1);
+}
