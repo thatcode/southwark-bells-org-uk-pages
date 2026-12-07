@@ -1,7 +1,2 @@
 User-agent: *
-Disallow: /background-images/
-Disallow: /css/
-Disallow: /favicon/
-Disallow: /files/
-Disallow: /images/
-Disallow: /js/
+Disallow: /

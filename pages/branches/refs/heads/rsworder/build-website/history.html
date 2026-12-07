@@ -4,7 +4,7 @@
 		<meta charset="utf-8">
 		<meta name="viewport" content="width=device-width, initial-scale=1">
 		<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-9ndCyUaIbzAi2FUVXJi0CjmCapSmO7SnpJef0486qhLnuZ2cdeRhO02iuK6FUUVM" crossorigin="anonymous">
-		<link href="/css/style.css" rel="stylesheet">
+		<link href="./css/style.css" rel="stylesheet">
 		<title>Southwark Cathedral Society of Bellringers: History</title>
 		<link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-touch-icon.png">
 		<link rel="icon" type="image/png" sizes="32x32" href="/favicon/favicon-32x32.png">
@@ -17,46 +17,59 @@
 		<meta name="theme-color" content="#ffffff">
 	</head>
 	<body>
-
+		<div class="container">
+			<div class="row collapse show" id="hideSize">
+				<div class="col-3 col-md-2"><a class="btn btn-primary" data-bs-toggle="collapse" href="#hideSize" role="button" aria-expanded="false" aria-controls="hideSize">Hide debug</a></div>
+				<div class="col-3 col-md-2 col-lg-1 d-block d-sm-none"><h1>XS</h1></div>
+				<div class="col-3 col-md-2 col-lg-1 d-none d-sm-block d-md-none"><h1>SM</h1></div>
+				<div class="col-3 col-md-2 col-lg-1 d-none d-md-block d-lg-none"><h1>MD</h1></div>
+				<div class="col-3 col-md-2 col-lg-1 d-none d-lg-block d-xl-none"><h1>LG</h1></div>
+				<div class="col-3 col-md-2 col-lg-1 d-none d-xl-block d-xxl-none"><h1>XL</h1></div>
+				<div class="col-3 col-md-2 col-lg-1 d-none d-xxl-block"><h1>XXL</h1></div>
+				<div class="col-3 col-md-2 col-lg-1"><h1 id="debugWidth"></h1></div>
+				<div class="col-4 col-lg-6 d-none d-md-block">&nbsp;</div>
+				<div class="col-3 col-md-2"><a class="btn btn-primary" href="./debug_page_list.html" role="button">List of pages</a></div>
+			</div>
+		</div>
 		<div class="container">
 			<div class="row position-relative">
-				<div class="col-12 ratio ratio-21x9 mx-auto background-image" style="background-image:url(/background-images/history.jpg);">
+				<div class="col-12 ratio ratio-21x9 mx-auto background-image" style="background-image:url(./background-images/history.jpg);">
 					<!-- Images should be 1750px wide, 750px high -->
 				</div>
 				<div class="col-12 position-absolute">
 					<nav class="navbar navbar-expand-md rounded">
 						<div class="container-fluid">
-							<a class="navbar-brand" href="/index">
-								<img src="/images/logo.gif" alt="Logo of the society">
+							<a class="navbar-brand" href="./index.html">
+								<img src="./images/logo.gif" alt="Logo of the society">
 							</a>
 							<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
 								<span class="navbar-toggler-icon"></span>
 							</button>
 							<div class="collapse navbar-collapse" id="navbarSupportedContent">
 								<ul class="navbar-nav me-auto mb-2 mb-md-0">
-									<li class="nav-item"><a class="nav-link" href="/ringing">Ringing Times</a></li>
+									<li class="nav-item"><a class="nav-link" href="./ringing.html">Ringing Times</a></li>
 									<li class="nav-item dropdown">
 										<a class="nav-link dropdown-toggle" id="navbarDropdownVisitors" role="button" data-bs-toggle="dropdown" aria-expanded="false">Visitors</a>
 										<ul class="dropdown-menu" aria-labelledby="navbarDropdownVisitors">
-											<li><a class="dropdown-item" href="/visitors#getting-here">Getting Here</a></li>
+											<li><a class="dropdown-item" href="./visitors.html#getting-here">Getting Here</a></li>
 											<li><hr class="dropdown-divider"></li>
-											<li><a class="dropdown-item" href="/visitors#visiting-ringers">Visiting Ringers</a></li>
-											<li><a class="dropdown-item" href="/visitors#visiting-bands">Visiting Bands</a></li>
+											<li><a class="dropdown-item" href="./visitors.html#visiting-ringers">Visiting Ringers</a></li>
+											<li><a class="dropdown-item" href="./visitors.html#visiting-bands">Visiting Bands</a></li>
 											<li><hr class="dropdown-divider"></li>
-											<li><a class="dropdown-item" href="/peals">Peals</a></li>
+											<li><a class="dropdown-item" href="./peals.html">Peals</a></li>
 										</ul>
 									</li>
 									<li class="nav-item dropdown">
 										<a class="nav-link dropdown-toggle" id="navbarDropdownSociety" role="button" data-bs-toggle="dropdown" aria-expanded="false">The Society</a>
 										<ul class="dropdown-menu" aria-labelledby="navbarDropdownSociety">
-											<li><a class="dropdown-item" href="/officers">Officers</a></li>
-											<li><a class="dropdown-item" href="/contests">Contests</a></li>
+											<li><a class="dropdown-item" href="./officers.html">Officers</a></li>
+											<li><a class="dropdown-item" href="./contests.html">Contests</a></li>
 											<li><hr class="dropdown-divider"></li>
-											<li><a class="dropdown-item" href="/peals#society">Peals by the Society</a></li>
-											<li><a class="dropdown-item active" aria-current="page" href="/history#society">History of the Society</a></li>
+											<li><a class="dropdown-item" href="./peals.html#society">Peals by the Society</a></li>
+											<li><a class="dropdown-item active" aria-current="page" href="./history.html#society">History of the Society</a></li>
 											<li><hr class="dropdown-divider"></li>
-											<li><a class="dropdown-item" href="/history#bigring">The Big Ring</a></li>
-											<li><a class="dropdown-item" href="/history#dickens">Charles Dickens at Southwark</a></li>
+											<li><a class="dropdown-item" href="./history.html#bigring">The Big Ring</a></li>
+											<li><a class="dropdown-item" href="./history.html#dickens">Charles Dickens at Southwark</a></li>
 										</ul>
 									</li>
 									<li class="nav-item dropdown">
@@ -64,14 +77,14 @@
 										<ul class="dropdown-menu" aria-labelledby="navbarDropdownCathedral">
 											<li><a class="dropdown-item" aria-current="page" href="http://cathedral.southwark.anglican.org">The Cathedral Website</a></li>
 											<li><hr class="dropdown-divider"></li>
-											<li><a class="dropdown-item" href="/bells#bells">Bells</a></li>
-											<li><a class="dropdown-item" href="/bells#sharp2">The Sharp 2<sup>nd</sup></a></li>
+											<li><a class="dropdown-item" href="./bells.html#bells">Bells</a></li>
+											<li><a class="dropdown-item" href="./bells.html#sharp2">The Sharp 2<sup>nd</sup></a></li>
 											<li><hr class="dropdown-divider"></li>
-											<li><a class="dropdown-item" href="/peals#cathedral">Peals at the Cathedral</a></li>
-											<li><a class="dropdown-item" href="/bells#history">History of the Bells</a></li>
+											<li><a class="dropdown-item" href="./peals.html#cathedral">Peals at the Cathedral</a></li>
+											<li><a class="dropdown-item" href="./bells.html#history">History of the Bells</a></li>
 										</ul>
 									</li>
-									<li class="nav-item"><a class="nav-link" href="/links">Links</a></li>
+									<li class="nav-item"><a class="nav-link" href="./links.html">Links</a></li>
 								</ul>
 							</div>
 						</div>
@@ -100,7 +113,7 @@
 				<div class="row">
 					<div class="col">
 						<figure class="figure float-end">
-							<img src="/images/ringers.jpg" alt="Members of the Society and visitors at practice, March 2001"/>
+							<img src="./images/ringers.jpg" alt="Members of the Society and visitors at practice, March 2001"/>
 							<figcaption class="figure-caption">Members of the Society and visitors at practice, March 2001.</figcaption>
 						</figure>
 						<p>The Society was formed in 1911 after the bells had been extensively restored and the tenor recast, at Whitechapel. Prior to this, there had been very little ringing for about 25 years. The bells had been in a state of neglect and regarded as virtually unringable for much of this time. The condition of the bells (and, incidentally, those of St. Mary-le Bow) had, at the turn of the century, been described more than once, in the columns of the Bell News as &quot;a scandal&quot;.</p>
@@ -111,11 +124,11 @@
 				<div class="row">
 					<div class="col">
 						<figure class="figure float-start">
-							<img src="/images/ringers1910.jpg" alt="The band who rang at the Memorial Service for Edward VII in 1910"/>
+							<img src="./images/ringers1910.jpg" alt="The band who rang at the Memorial Service for Edward VII in 1910"/>
 							<figcaption class="figure-caption">The band who rang at the Memorial<br/>Service for Edward VII in 1910.</figcaption>
 						</figure>
 						<figure class="figure float-end">
-							<img src="/images/seal.gif" alt="Seal of the Society, 1912"/>
+							<img src="./images/seal.gif" alt="Seal of the Society, 1912"/>
 							<figcaption class="figure-caption">Seal of the Society, 1912.</figcaption>
 						</figure>
 						<p>When he mentioned the name Richard White, I realised at once who he was and was able to explain the connection. I went back to the tower and brought down, for him, a photograph of the dedication of the new tenor bell in 1911, and a copy of the Ringing World in which the photograph had been reproduced. His wife immediately recognised his father, standing with the dedication group under the tower. So, after a pleasant chat, they went away, very happily.</p>
@@ -160,7 +173,7 @@
 				<div class="row">
 					<div class="col">
 						<figure class="figure float-end">
-							<img src="/images/ringers3.jpg" alt="Harold Rogers &amp; John Mudd"/>
+							<img src="./images/ringers3.jpg" alt="Harold Rogers &amp; John Mudd"/>
 							<figcaption class="figure-caption">Harold Rogers &amp; John Mudd.</figcaption>
 						</figure>
 						<p>A system of members and associate members emerged and there was a great deal of goodwill and support for the tower for several years, probably helped by the fact that it was the only London 12-bell tower regularly available for peals. So we see a wide ranging membership, including, in 1955, for example, John Cannell (West Wickham), Tom Fox (Stepney), John Mudd (Mortlake), Jim Phillips (Primrose Hill), Jack Waugh (Woodford), Bernadette Whistler (Provost's Secretary), Ken Cherril (Streatham) and Aubrey Winn. Associate members were Tom Archer, Tom Farmer and Chris Rew (Clapham Common RC Church), Fred Hurrell (Eltham) George Parsons (Clerkenwell), Jim Rea (Streatham). Shortly afterwards, Bill Rawlings of St Paul's Cathedral and Beckenham became the Belfry Warden. We know that this band was capable of ringing the twelve and more information regarding this period will be included when available.</p>
@@ -174,7 +187,7 @@
 				<div class="row">
 					<div class="col">
 						<figure class="figure float-end">
-							<img src="/images/ringers2.jpg" alt="Tony Braben &amp; Jeremy Byers on 10 &amp; 11"/>
+							<img src="./images/ringers2.jpg" alt="Tony Braben &amp; Jeremy Byers on 10 &amp; 11"/>
 							<figcaption class="figure-caption">Tony Braben &amp; Jeremy Byers on 10 &amp; 11.</figcaption>
 						</figure>
 						<p>I had, by then, been ringing with Monty Meyer's 3<sup>rd</sup> Sunday evening band for about five years. Monty, in turn, had been a regular supporter of the 2<sup>nd</sup> Wednesday practices. We discussed the problems that Jack Euston had created, with him, and managed to persuade him to allow a further practice in alternate months for those connected with the 3<sup>rd</sup> Sunday ringing. Thus began the very first 12-bell practice to be run by the London County Association. Olive Rogers was Master of the London County at the time and very quickly established a successful 12-bell practice - the first in London to be run by a Society other than the College Youths or the Cumberlands. This continued for some twenty years until the long decline of the London County commenced in 1990.</p>
@@ -282,7 +295,7 @@
 			
 					<div class="col-2 col-lg-1"><p>23.03.96</p></div>
 					<div class="col-4 col-lg-2">&nbsp;</div>
-					<div class="col-6 col-lg-9"><p>Society enters <a href="/contests#nat-12">National 12-bell Striking Contest</a> for the first time. Placed 3<sup>rd</sup> out of 8 bands, ringing Yorkshire Surprise Maximus</p></div>
+					<div class="col-6 col-lg-9"><p>Society enters <a href="./contests.html#nat-12">National 12-bell Striking Contest</a> for the first time. Placed 3<sup>rd</sup> out of 8 bands, ringing Yorkshire Surprise Maximus</p></div>
 			
 					<div class="col-2 col-lg-1"><p>05.05.96</p></div>
 					<div class="col-4 col-lg-2"><p>1346 Yorkshire S Maximus</p></div>
@@ -310,7 +323,7 @@
 			
 					<div class="col-2 col-lg-1"><p>01.05.99</p></div>
 					<div class="col-4 col-lg-2">&nbsp;</div>
-					<div class="col-6 col-lg-9"><p>Society wins <a href="/contests#tewks">Tewkesbury Shield 10-bell Contest</a></p></div>
+					<div class="col-6 col-lg-9"><p>Society wins <a href="./contests.html#tewks">Tewkesbury Shield 10-bell Contest</a></p></div>
 			
 					<div class="col-2 col-lg-1"><p>02.05.99</p></div>
 					<div class="col-4 col-lg-2"><p>5007 Stedman Cinques</p></div>
@@ -330,7 +343,7 @@
 			
 					<div class="col-2 col-lg-1"><p>05.05.01</p></div>
 					<div class="col-4 col-lg-2">&nbsp;</div>
-					<div class="col-6 col-lg-9"><p>Society wins <a href="/contests#tewks">Tewkesbury Shield</a> again</p></div>
+					<div class="col-6 col-lg-9"><p>Society wins <a href="./contests.html#tewks">Tewkesbury Shield</a> again</p></div>
 			
 					<div class="col-2 col-lg-1"><p>24.01.04</p></div>
 					<div class="col-4 col-lg-2"><p>5091 Stedman Cinques</p></div>
@@ -362,7 +375,7 @@
 				<div class="row">
 					<div class="col">
 						<figure class="figure float-end">
-							<img src="/images/notice.jpg" alt="Warning notice"/>
+							<img src="./images/notice.jpg" alt="Warning notice"/>
 							<figcaption class="figure-caption">Warning notice.</figcaption>
 						</figure>
 						<p><em>In January 1869, Charles Dickens attended a meeting of the Ancient Society of College Youths and ringing practice at St Saviour's. The following extracts are from the account of his visit published in &quot;All the Year Round&quot; for February 27<sup>th</sup>, 1869.</em></p>
@@ -374,7 +387,7 @@
 				<div class="row">
 					<div class="col">
 						<figure class="figure float-end">
-							<img src="/images/pboard1837.jpg" alt="Peal board recording the first of Stedman Cinques in the tower"/>
+							<img src="./images/pboard1837.jpg" alt="Peal board recording the first of Stedman Cinques in the tower"/>
 							<figcaption class="figure-caption">Peal board recording the first of Stedman Cinques in the tower.</figcaption>
 						</figure>
 						<p>The ropes of the twelve bells pass through holes in the ceiling, and reach the floor. Under each is a little raised platform for the ringer to stand on, with a strap for his foot to help him in getting a good purchase and each rope half way up is covered by some four feet by a fluffy, woolly looking covering, technically called a &quot;sally&quot; and intended to afford a good hold to the ringer as he checks his bell in the pull down. The case of the church clock fills up one side of the room, and from it unearthly clickings and wheezings presently come as the clock strives in vain to strike. To strike a vibrating bell suddenly from a fresh quarter is to crack it, so when the bells are rung their connection with the clock has to be temporarily severed.</p>
@@ -450,7 +463,7 @@
 				<div class="row">
 					<div class="col">
 						<figure class="figure float-end">
-							<img src="/images/pboard1923.jpg" alt="The peal board, with the small brass plate recording the falseness at the bottom"/>
+							<img src="./images/pboard1923.jpg" alt="The peal board, with the small brass plate recording the falseness at the bottom"/>
 							<figcaption class="figure-caption">The peal board, with the small brass plate recording the falseness at the bottom.</figcaption>
 						</figure>
 						<p>The peal was shortened to 12,675 and was successfully brought round in nine hours and forty-seven minutes. The Ringing World reported:</p>
@@ -470,7 +483,7 @@
 				<div class="row">
 					<div class="col">
 						<figure class="figure float-end">
-							<img src="/images/bigring2.gif" alt="The band after the peal, front row (R to L) 1 - 6, back row (L to R) 7 - 12"/>
+							<img src="./images/bigring2.gif" alt="The band after the peal, front row (R to L) 1 - 6, back row (L to R) 7 - 12"/>
 							<figcaption class="figure-caption">The band after the peal, front row (R to L) 1 - 6, back row (L to R) 7 - 12.</figcaption>
 						</figure>
 						<p>&quot;When the bells ran smoothly round, a considerable number of ringers had assembled, and the successful band received the hearty congratulations of all.&quot;</p>
@@ -543,8 +556,8 @@
 		</div>
 		<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js" integrity="sha384-geWF76RCwLtnZ8qwWowPQNguL3RmwHVBC9FhGdlKrxdiJJigb/j/68SIy3Te4Bkz" crossorigin="anonymous"></script>
 		<script src="https://code.jquery.com/jquery-3.7.0.min.js" integrity="sha256-2Pmvv0kuTBOenSvLm6bvfBSSHrUJ+3A7x6P5Ebd07/g=" crossorigin="anonymous"></script>
+		<script src="./debug_js/debug_javascript.js"></script>
 
-
-		<div class="d-none" gen="1796655446.7629635"></div>
+		<div class="d-none" gen="1796663202.261978"></div>
 	</body>
 </html>

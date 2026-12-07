@@ -4,7 +4,7 @@
 		<meta charset="utf-8">
 		<meta name="viewport" content="width=device-width, initial-scale=1">
 		<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-9ndCyUaIbzAi2FUVXJi0CjmCapSmO7SnpJef0486qhLnuZ2cdeRhO02iuK6FUUVM" crossorigin="anonymous">
-		<link href="/css/style.css" rel="stylesheet">
+		<link href="./css/style.css" rel="stylesheet">
 		<title>Southwark Cathedral Society of Bellringers: The Bells</title>
 		<link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-touch-icon.png">
 		<link rel="icon" type="image/png" sizes="32x32" href="/favicon/favicon-32x32.png">
@@ -17,46 +17,59 @@
 		<meta name="theme-color" content="#ffffff">
 	</head>
 	<body>
-
+		<div class="container">
+			<div class="row collapse show" id="hideSize">
+				<div class="col-3 col-md-2"><a class="btn btn-primary" data-bs-toggle="collapse" href="#hideSize" role="button" aria-expanded="false" aria-controls="hideSize">Hide debug</a></div>
+				<div class="col-3 col-md-2 col-lg-1 d-block d-sm-none"><h1>XS</h1></div>
+				<div class="col-3 col-md-2 col-lg-1 d-none d-sm-block d-md-none"><h1>SM</h1></div>
+				<div class="col-3 col-md-2 col-lg-1 d-none d-md-block d-lg-none"><h1>MD</h1></div>
+				<div class="col-3 col-md-2 col-lg-1 d-none d-lg-block d-xl-none"><h1>LG</h1></div>
+				<div class="col-3 col-md-2 col-lg-1 d-none d-xl-block d-xxl-none"><h1>XL</h1></div>
+				<div class="col-3 col-md-2 col-lg-1 d-none d-xxl-block"><h1>XXL</h1></div>
+				<div class="col-3 col-md-2 col-lg-1"><h1 id="debugWidth"></h1></div>
+				<div class="col-4 col-lg-6 d-none d-md-block">&nbsp;</div>
+				<div class="col-3 col-md-2"><a class="btn btn-primary" href="./debug_page_list.html" role="button">List of pages</a></div>
+			</div>
+		</div>
 		<div class="container">
 			<div class="row position-relative">
-				<div class="col-12 ratio ratio-21x9 mx-auto background-image" style="background-image:url(/background-images/bells.jpg);">
+				<div class="col-12 ratio ratio-21x9 mx-auto background-image" style="background-image:url(./background-images/bells.jpg);">
 					<!-- Images should be 1750px wide, 750px high -->
 				</div>
 				<div class="col-12 position-absolute">
 					<nav class="navbar navbar-expand-md rounded">
 						<div class="container-fluid">
-							<a class="navbar-brand" href="/index">
-								<img src="/images/logo.gif" alt="Logo of the society">
+							<a class="navbar-brand" href="./index.html">
+								<img src="./images/logo.gif" alt="Logo of the society">
 							</a>
 							<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
 								<span class="navbar-toggler-icon"></span>
 							</button>
 							<div class="collapse navbar-collapse" id="navbarSupportedContent">
 								<ul class="navbar-nav me-auto mb-2 mb-md-0">
-									<li class="nav-item"><a class="nav-link" href="/ringing">Ringing Times</a></li>
+									<li class="nav-item"><a class="nav-link" href="./ringing.html">Ringing Times</a></li>
 									<li class="nav-item dropdown">
 										<a class="nav-link dropdown-toggle" id="navbarDropdownVisitors" role="button" data-bs-toggle="dropdown" aria-expanded="false">Visitors</a>
 										<ul class="dropdown-menu" aria-labelledby="navbarDropdownVisitors">
-											<li><a class="dropdown-item" href="/visitors#getting-here">Getting Here</a></li>
+											<li><a class="dropdown-item" href="./visitors.html#getting-here">Getting Here</a></li>
 											<li><hr class="dropdown-divider"></li>
-											<li><a class="dropdown-item" href="/visitors#visiting-ringers">Visiting Ringers</a></li>
-											<li><a class="dropdown-item" href="/visitors#visiting-bands">Visiting Bands</a></li>
+											<li><a class="dropdown-item" href="./visitors.html#visiting-ringers">Visiting Ringers</a></li>
+											<li><a class="dropdown-item" href="./visitors.html#visiting-bands">Visiting Bands</a></li>
 											<li><hr class="dropdown-divider"></li>
-											<li><a class="dropdown-item" href="/peals">Peals</a></li>
+											<li><a class="dropdown-item" href="./peals.html">Peals</a></li>
 										</ul>
 									</li>
 									<li class="nav-item dropdown">
 										<a class="nav-link dropdown-toggle" id="navbarDropdownSociety" role="button" data-bs-toggle="dropdown" aria-expanded="false">The Society</a>
 										<ul class="dropdown-menu" aria-labelledby="navbarDropdownSociety">
-											<li><a class="dropdown-item" href="/officers">Officers</a></li>
-											<li><a class="dropdown-item" href="/contests">Contests</a></li>
+											<li><a class="dropdown-item" href="./officers.html">Officers</a></li>
+											<li><a class="dropdown-item" href="./contests.html">Contests</a></li>
 											<li><hr class="dropdown-divider"></li>
-											<li><a class="dropdown-item" href="/peals#society">Peals by the Society</a></li>
-											<li><a class="dropdown-item" href="/history#society">History of the Society</a></li>
+											<li><a class="dropdown-item" href="./peals.html#society">Peals by the Society</a></li>
+											<li><a class="dropdown-item" href="./history.html#society">History of the Society</a></li>
 											<li><hr class="dropdown-divider"></li>
-											<li><a class="dropdown-item" href="/history#bigring">The Big Ring</a></li>
-											<li><a class="dropdown-item" href="/history#dickens">Charles Dickens at Southwark</a></li>
+											<li><a class="dropdown-item" href="./history.html#bigring">The Big Ring</a></li>
+											<li><a class="dropdown-item" href="./history.html#dickens">Charles Dickens at Southwark</a></li>
 										</ul>
 									</li>
 									<li class="nav-item dropdown">
@@ -64,14 +77,14 @@
 										<ul class="dropdown-menu" aria-labelledby="navbarDropdownCathedral">
 											<li><a class="dropdown-item" aria-current="page" href="http://cathedral.southwark.anglican.org">The Cathedral Website</a></li>
 											<li><hr class="dropdown-divider"></li>
-											<li><a class="dropdown-item active" aria-current="page" href="/bells#bells">Bells</a></li>
-											<li><a class="dropdown-item" href="/bells#sharp2">The Sharp 2<sup>nd</sup></a></li>
+											<li><a class="dropdown-item active" aria-current="page" href="./bells.html#bells">Bells</a></li>
+											<li><a class="dropdown-item" href="./bells.html#sharp2">The Sharp 2<sup>nd</sup></a></li>
 											<li><hr class="dropdown-divider"></li>
-											<li><a class="dropdown-item" href="/peals#cathedral">Peals at the Cathedral</a></li>
-											<li><a class="dropdown-item" href="/bells#history">History of the Bells</a></li>
+											<li><a class="dropdown-item" href="./peals.html#cathedral">Peals at the Cathedral</a></li>
+											<li><a class="dropdown-item" href="./bells.html#history">History of the Bells</a></li>
 										</ul>
 									</li>
-									<li class="nav-item"><a class="nav-link" href="/links">Links</a></li>
+									<li class="nav-item"><a class="nav-link" href="./links.html">Links</a></li>
 								</ul>
 							</div>
 						</div>
@@ -98,7 +111,7 @@
 					</div>
 				</div>
 				<h2 id="bells">The Present Ring</h2>
-				<p>Listen to a recording of the bells. <a href="/files/Bells.wav">Click to play</a>.</p>
+				<p>Listen to a recording of the bells. <a href="./files/Bells.wav">Click to play</a>.</p>
 			
 				<div class="row">
 					<div class="col-12 d-block d-lg-none"><p>More information is available on wider screens.</p></div>
@@ -283,26 +296,26 @@
 				<h2>Jim Prior Memorial</h2>
 				<p>Southwark Cathedral now has a sharp second, enabling a light octave (tenor 15cwt in F) to be rung. The new bell, commissioned to commemorate the Diocesan Centenary and as a memorial to the late Jim Prior, was cast and installed by Hayward Mills Associates in May 2005. The dedication took place as part of a great centenary celebration on May 14<sup>th</sup>, which also coincided with the Surrey Association's 125<sup>th</sup> anniversary.</p>
 				<div class="row">
-					<div class="col-6 col-md-4 col-lg-3 col-xxl-2 p-2"><img class="centered" src="/images/tnjpb1.jpg"/></div>
-					<div class="col-6 col-md-4 col-lg-3 col-xxl-2 p-2"><img class="centered" src="/images/tnjpb2.jpg"/></div>
-					<div class="col-6 col-md-4 col-lg-3 col-xxl-2 p-2"><img class="centered" src="/images/tnjpb3.jpg"/></div>
-					<div class="col-6 col-md-4 col-lg-3 col-xxl-2 p-2"><img class="centered" src="/images/tnjpb4.jpg"/></div>
-					<div class="col-6 col-md-4 col-lg-3 col-xxl-2 p-2"><img class="centered" src="/images/tnjpb5.jpg"/></div>
-					<div class="col-6 col-md-4 col-lg-3 col-xxl-2 p-2"><img class="centered" src="/images/tnjpb6.jpg"/></div>
-					<div class="col-6 col-md-4 col-lg-3 col-xxl-2 p-2"><img class="centered" src="/images/tnjpb7.jpg"/></div>
-					<div class="col-6 col-md-4 col-lg-3 col-xxl-2 p-2"><img class="centered" src="/images/tnjpb8.jpg"/></div>
-					<div class="col-6 col-md-4 col-lg-3 col-xxl-2 p-2"><img class="centered" src="/images/tnjpb9.jpg"/></div>
-					<div class="col-6 col-md-4 col-lg-3 col-xxl-2 p-2"><img class="centered" src="/images/tnjpb10.jpg"/></div>
-					<div class="col-6 col-md-4 col-lg-3 col-xxl-2 p-2"><img class="centered" src="/images/tnjpb11.jpg"/></div>
-					<div class="col-6 col-md-4 col-lg-3 col-xxl-2 p-2"><img class="centered" src="/images/tnjpb12.jpg"/></div>
-					<div class="col-6 col-md-4 col-lg-3 col-xxl-2 p-2"><img class="centered" src="/images/tnjpb13.jpg"/></div>
-					<div class="col-6 col-md-4 col-lg-3 col-xxl-2 p-2"><img class="centered" src="/images/tnjpb14.jpg"/></div>
-					<div class="col-6 col-md-4 col-lg-3 col-xxl-2 p-2"><img class="centered" src="/images/tnjpb15.jpg"/></div>
-					<div class="col-6 col-md-4 col-lg-3 col-xxl-2 p-2"><img class="centered" src="/images/tnjpb16.jpg"/></div>
-					<div class="col-6 col-md-4 col-lg-3 col-xxl-2 p-2"><img class="centered" src="/images/tnjpb17.jpg"/></div>
-					<div class="col-6 col-md-4 col-lg-3 col-xxl-2 p-2"><img class="centered" src="/images/tnjpb18.jpg"/></div>
-					<div class="col-6 col-md-4 col-lg-3 col-xxl-2 p-2"><img class="centered" src="/images/tnjpb19.jpg"/></div>
-					<div class="col-6 col-md-4 col-lg-3 col-xxl-2 p-2"><img class="centered" src="/images/tnjpb20.jpg"/></div>
+					<div class="col-6 col-md-4 col-lg-3 col-xxl-2 p-2"><img class="centered" src="./images/tnjpb1.jpg"/></div>
+					<div class="col-6 col-md-4 col-lg-3 col-xxl-2 p-2"><img class="centered" src="./images/tnjpb2.jpg"/></div>
+					<div class="col-6 col-md-4 col-lg-3 col-xxl-2 p-2"><img class="centered" src="./images/tnjpb3.jpg"/></div>
+					<div class="col-6 col-md-4 col-lg-3 col-xxl-2 p-2"><img class="centered" src="./images/tnjpb4.jpg"/></div>
+					<div class="col-6 col-md-4 col-lg-3 col-xxl-2 p-2"><img class="centered" src="./images/tnjpb5.jpg"/></div>
+					<div class="col-6 col-md-4 col-lg-3 col-xxl-2 p-2"><img class="centered" src="./images/tnjpb6.jpg"/></div>
+					<div class="col-6 col-md-4 col-lg-3 col-xxl-2 p-2"><img class="centered" src="./images/tnjpb7.jpg"/></div>
+					<div class="col-6 col-md-4 col-lg-3 col-xxl-2 p-2"><img class="centered" src="./images/tnjpb8.jpg"/></div>
+					<div class="col-6 col-md-4 col-lg-3 col-xxl-2 p-2"><img class="centered" src="./images/tnjpb9.jpg"/></div>
+					<div class="col-6 col-md-4 col-lg-3 col-xxl-2 p-2"><img class="centered" src="./images/tnjpb10.jpg"/></div>
+					<div class="col-6 col-md-4 col-lg-3 col-xxl-2 p-2"><img class="centered" src="./images/tnjpb11.jpg"/></div>
+					<div class="col-6 col-md-4 col-lg-3 col-xxl-2 p-2"><img class="centered" src="./images/tnjpb12.jpg"/></div>
+					<div class="col-6 col-md-4 col-lg-3 col-xxl-2 p-2"><img class="centered" src="./images/tnjpb13.jpg"/></div>
+					<div class="col-6 col-md-4 col-lg-3 col-xxl-2 p-2"><img class="centered" src="./images/tnjpb14.jpg"/></div>
+					<div class="col-6 col-md-4 col-lg-3 col-xxl-2 p-2"><img class="centered" src="./images/tnjpb15.jpg"/></div>
+					<div class="col-6 col-md-4 col-lg-3 col-xxl-2 p-2"><img class="centered" src="./images/tnjpb16.jpg"/></div>
+					<div class="col-6 col-md-4 col-lg-3 col-xxl-2 p-2"><img class="centered" src="./images/tnjpb17.jpg"/></div>
+					<div class="col-6 col-md-4 col-lg-3 col-xxl-2 p-2"><img class="centered" src="./images/tnjpb18.jpg"/></div>
+					<div class="col-6 col-md-4 col-lg-3 col-xxl-2 p-2"><img class="centered" src="./images/tnjpb19.jpg"/></div>
+					<div class="col-6 col-md-4 col-lg-3 col-xxl-2 p-2"><img class="centered" src="./images/tnjpb20.jpg"/></div>
 				</div>
 				<h2>Jim Prior</h2>
 				<p>For the last dozen or so years of his life, Jim was a regular member of the Cathedral band. One of the last events he attended, a few weeks before his death in 1994, was the Southwark ringers' annual dinner. But Jim's connection with ringing at Southwark went back for more than 60 years.</p>
@@ -329,7 +342,7 @@
 				<div class="row">
 					<div class="col">
 						<figure class="figure float-end">
-							<img src="/images/tower.jpg" alt="The Cathedral from the North"/>
+							<img src="./images/tower.jpg" alt="The Cathedral from the North"/>
 							<figcaption class="figure-caption">The Cathedral from the North.</figcaption>
 						</figure>
 						<p>The history of St Saviour's goes back for over a thousand years. There was a church on the site of the present cathedral long before the Conquest, inhabited by a house of sisters, founded by a maiden named Mary. Reliable, documented history, however, does not begin until 1106, when Bishop Gifford built a priory church for Augustinian canons. This first building was sadly destroyed by fire in 1212, and was replaced by another built during the period 1207-13. The retrochoir (behind the magnificent altar screen) still remains from this church, saved from decay by architect George Gwilt in 1833. Building of the tower commenced in 1310, but was not completed until 1400, when the transepts were added. These were also remodelled later.</p>
@@ -341,7 +354,7 @@
 				<div class="row">
 					<div class="col">
 						<figure class="figure float-end">
-							<img src="/images/view-nw.jpg" alt="View North-west from the top of the tower"/>
+							<img src="./images/view-nw.jpg" alt="View North-west from the top of the tower"/>
 							<figcaption class="figure-caption">View North-west from the top of the tower.</figcaption>
 						</figure>
 						<p>The tower, as we have previously seen, was begun in 1310, when the four massive Norman piers were erected. The top two tiers of the tower were built by Bishop Fox of Winchester between 1520 and 1528. Each stage has two large windows on each side. The upper stage is surmounted by an embattled parapet, formed of alternate panels of dark flint and white stone. Octagonal, crocketted pinnacles, topped with vanes, rise from each of the four angles. The vanes were added by George Gwilt when the tower was restored in 1818, replacing the originals of 1689.</p>
@@ -458,7 +471,7 @@
 				<div class="row">
 					<div class="col">
 						<figure class="figure float-end">
-							<img src="/images/bells123.jpg" alt="The front bells"/>
+							<img src="./images/bells123.jpg" alt="The front bells"/>
 							<figcaption class="figure-caption">The front bells.</figcaption>
 						</figure>
 						<p>Late in the seventeenth century, the authorities of St Saviour's church were clearly beginning to consider the possibility of augmenting the bells. The guide to the history of church bells in Worcestershire states that Mr. Prattington of Great Malvern &quot;has a note dated 1746, stating that &quot;The Tower [Great Malvern] has Bells remaining in it; 3 others, as I was informed by the Clark, were sold some 50 or 60 years ago to St Mary Overy's church in London&quot;&quot; No other record of this transaction can be found, so it can only be assumed that, if indeed it took place, the metal from the Malvern bells was melted down as scrap to provide for the new twelve at Southwark.</p>
@@ -588,7 +601,7 @@
 				<div class="row">
 					<div class="col">
 						<figure class="figure float-end">
-							<img src="/images/peter.jpg" alt="St Peter's Bell"/>
+							<img src="./images/peter.jpg" alt="St Peter's Bell"/>
 							<figcaption class="figure-caption">St Peter's Bell.</figcaption>
 						</figure>
 						<p>The tower also contains a fourteenth bell, &quot;Peter&quot;, originally one of two cast by Thomas Mears in 1838/9 for St Peter's church, Sumner Street, Southwark, which was bombed in 1940.</p>
@@ -617,8 +630,8 @@
 		</div>
 		<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js" integrity="sha384-geWF76RCwLtnZ8qwWowPQNguL3RmwHVBC9FhGdlKrxdiJJigb/j/68SIy3Te4Bkz" crossorigin="anonymous"></script>
 		<script src="https://code.jquery.com/jquery-3.7.0.min.js" integrity="sha256-2Pmvv0kuTBOenSvLm6bvfBSSHrUJ+3A7x6P5Ebd07/g=" crossorigin="anonymous"></script>
+		<script src="./debug_js/debug_javascript.js"></script>
 
-
-		<div class="d-none" gen="1796655446.7718585"></div>
+		<div class="d-none" gen="1796663202.277162"></div>
 	</body>
 </html>
